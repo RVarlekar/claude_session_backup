@@ -9,7 +9,7 @@
 | `session-export-*/` | Claude app से export किए गए 5 sessions (raw `.jsonl`) |
 | [tools/sync_sessions.py](tools/sync_sessions.py) | `sessions/` बनाने वाली script |
 
-**रोज़ का क्रम:** 15:50 पर Windows task `Claude Session Sync 3:50PM` `tools/sync_sessions.py` चलाता है (सिर्फ़ `R:\PersonalProject\*`,
+**रोज़ का क्रम:** 15:50 पर Windows task `Claude Session Sync 1550` `tools/sync_sessions.py` चलाता है (सिर्फ़ `R:\PersonalProject\*`,
 `R:\R&D` और `R:\ollama` के sessions; F: के office/shared projects, temp folders और automated teacher calls नहीं)। 16:00 पर
 `Claude Auto-Push GitHub 4PM` इसे commit करके GitHub (RVarlekar) पर push करता है।
 
