@@ -1,0 +1,169 @@
+
+=== google search results (total 20)
+apify/google-search-scraper | Google Search Results Scraper | users 246695 30d 27480 | rating 4.66(219) | PPE Scraped search result page={'FREE': 4.5, 'BRONZE': 2.5, 'SILVER': 1.95, 'GOLD': 1.8, 'PLATINUM': 1.5, 'DIAMOND': 1.2}/1k; Add-on: Google AI Overview={'FREE': 3.0, 'BRONZE': 2.0, 'SILVER': 1.5, 'GOLD': 1.0, 'PLATINUM': 0.7, 'DIAMOND': 0.5}/1k; Add-on: Google AI Mode={'FREE': 200.0, 'BRONZE': 5.0, 'SILVER': 3.0
+scraperlink/google-search-results-serp-scraper | Google Search Results (~$0.05/1K Results | users 17640 30d 1885 | rating 4.8(44) | PPE search result pages=0.5/1k | notice NONE
+igolaizola/google-search-scraper-ppe | Google Search Scraper ($0.15 per 1000 re | users 3372 30d 398 | rating 4.09(6) | PPE Result={'FREE': 0.3, 'BRONZE': 0.15, 'SILVER': 0.14, 'GOLD': 0.13, 'PLATINUM': 0.13, 'DIAMOND': 0.13}/1k; Actor Start={'FREE': 1.0, 'BRONZE': 0.5, 'SILVER': 0.4, 'GOLD': 0.3, 'PLATINUM': 0.3, 'DIAMOND': 0.3}/1k | notice NONE
+epctex/google-search-scraper | Google Search Scraper | users 2804 30d 27 | rating 3.48(13) | FREE | notice NONE
+apidojo/google-search-scraper | Google Search Results Scraper (SERP) | users 2218 30d 307 | rating 3.9(11) | PPE Search Query Execution={'FREE': 2.0, 'BRONZE': 1.98, 'SILVER': 1.96, 'GOLD': 1.94, 'PLATINUM': 1.9, 'DIAMOND': 1.88}/1k; Search Result Item={'FREE': 0.2, 'BRONZE': 0.198, 'SILVER': 0.196, 'GOLD': 0.194, 'PLATINUM': 0.19, 'DIAMOND': 0.188}/1k | notice NONE
+lofomachines/google-serp-scraper | Cheapest Google Search Results (Fast and | users 1309 30d 190 | rating 0(0) | PPE result={'FREE': 0.5, 'BRONZE': 0.14, 'SILVER': 0.14, 'GOLD': 0.14, 'PLATINUM': 0.14, 'DIAMOND': 0.14}/1k; Actor Start=0.05/1k; Server search result={'FREE': 0.5, 'BRONZE': 0.14, 'SILVER': 0.14, 'GOLD': 0.14, 'PLATINUM': 0.14, 'DIAMOND': 0.14}/1k | notice NONE
+s-r/free-google-search-results-serp---only-0-25-per-1-000-results | Free Google Search Results Scraper - SER | users 1104 30d 63 | rating 4.48(4) | PPE result=0.35/1k | notice NONE
+saswave/google-search-parser-google-maps-my-business | Google search Parser google maps / my bu | users 886 30d 1 | rating 1(1) | PPE Actor Start=0.05/1k; result={'FREE': 4.0, 'BRONZE': 3.0, 'SILVER': 2.5, 'GOLD': 2.0, 'PLATINUM': 2.0, 'DIAMOND': 2.0}/1k | notice NONE
+eiv/google-search-scraper | Google Search Results Scraper - SERP API | users 446 30d 267 | rating 4(1) | PPE Actor Start=0.05/1k; Search results page={'FREE': 0.6, 'BRONZE': 0.5, 'SILVER': 0.45, 'GOLD': 0.4, 'PLATINUM': 0.4, 'DIAMOND': 0.4}/1k; Full results page add-on={'FREE': 5.5, 'BRONZE': 4.5, 'SILVER': 4.0, 'GOLD': 3.6, 'PLATINUM': 3.6, 'DIAMOND': 3.6}/1k | notice NONE
+
+=== google news (total 20)
+lhotanova/google-news-scraper | Google News Scraper | users 3896 30d 463 | rating 4.39(12) | PPE Actor Start={'FREE': 5.0, 'BRONZE': 5.0, 'SILVER': 4.0, 'GOLD': 3.25, 'PLATINUM': 3.25, 'DIAMOND': 3.25}/1k; News result={'FREE': 2.0, 'BRONZE': 2.0, 'SILVER': 1.6, 'GOLD': 1.3, 'PLATINUM': 1.3, 'DIAMOND': 1.3}/1k; Add-on: Resolved article URL={'FREE': 1.0, 'BRONZE': 1.0, 'SILVER': 0.8, 'GOLD': 0.65, 'PLATINUM': 0.65, 'DI
+data_xplorer/google-news-scraper-fast | Google News Scraper | users 2910 30d 592 | rating 4.9(5) | PPE result={'FREE': 4.0, 'BRONZE': 4.0, 'SILVER': 3.75, 'GOLD': 1.0, 'PLATINUM': 1.0, 'DIAMOND': 1.0}/1k | notice NONE
+easyapi/google-news-scraper | Google News Scraper — Headlines by Keywo | users 2806 30d 87 | rating 4.26(10) | PPE result=5.0/1k; Actor Start=90.0/1k | notice NONE
+automation-lab/google-news-scraper | Google News Scraper | users 982 30d 238 | rating 0(0) | PPE Run started=5.0/1k; Article scraped={'FREE': 2.3, 'BRONZE': 2.0, 'SILVER': 1.56, 'GOLD': 1.2, 'PLATINUM': 0.8, 'DIAMOND': 0.56}/1k | notice NONE
+scrapestorm/google-news-scraper-fast-cheap-pay-per-results | Google News Scraper Fast & cheap ⭐ (Pay  | users 770 30d 11 | rating 3.66(21) | PPE result=4.99/1k | notice NONE
+epctex/google-news-scraper | Google News Scraper | users 625 30d 12 | rating 5(8) | FREE | notice NONE
+memo23/google-news-scraper | Google News Scraper · Full Article Bodie | users 201 30d 51 | rating 5(3) | PPE result={'FREE': 2.5, 'BRONZE': 2.37, 'SILVER': 2.25, 'GOLD': 2.13, 'PLATINUM': 2.13, 'DIAMOND': 2.13}/1k; Url Resolved={'FREE': 0.5, 'BRONZE': 0.47, 'SILVER': 0.45, 'GOLD': 0.42, 'PLATINUM': 0.42, 'DIAMOND': 0.42}/1k; Body enriched={'FREE': 0.5, 'BRONZE': 0.47, 'SILVER': 0.45, 'GOLD': 0.42, 'PLATINUM': 0.42, 
+solidcode/google-news-scraper | Google News Scraper | users 164 30d 22 | rating 5(1) | PPE result={'FREE': 1.5, 'BRONZE': 1.2, 'SILVER': 1.0, 'GOLD': 0.9, 'PLATINUM': 0.9, 'DIAMOND': 0.9}/1k; Resolve publisher URL={'FREE': 1.5, 'BRONZE': 1.2, 'SILVER': 1.0, 'GOLD': 0.9, 'PLATINUM': 0.9, 'DIAMOND': 0.9}/1k; Actor Start=0.05/1k | notice NONE
+data_xplorer/google-news-scraper | Google News Scraper | users 151 30d 2 | rating 5.0(3) | PPE Actor Start=5.0/1k; result={'GOLD': 1.0, 'PLATINUM': 1.0, 'DIAMOND': 1.0, 'SILVER': 2.0, 'BRONZE': 3.0, 'FREE': 4.0}/1k | notice NONE
+
+=== news articles (total 20)
+lhotanova/google-news-scraper | Google News Scraper | users 3896 30d 463 | rating 4.39(12) | PPE Actor Start={'FREE': 5.0, 'BRONZE': 5.0, 'SILVER': 4.0, 'GOLD': 3.25, 'PLATINUM': 3.25, 'DIAMOND': 3.25}/1k; News result={'FREE': 2.0, 'BRONZE': 2.0, 'SILVER': 1.6, 'GOLD': 1.3, 'PLATINUM': 1.3, 'DIAMOND': 1.3}/1k; Add-on: Resolved article URL={'FREE': 1.0, 'BRONZE': 1.0, 'SILVER': 0.8, 'GOLD': 0.65, 'PLATINUM': 0.65, 'DI
+data_xplorer/google-news-scraper-fast | Google News Scraper | users 2910 30d 592 | rating 4.9(5) | PPE result={'FREE': 4.0, 'BRONZE': 4.0, 'SILVER': 3.75, 'GOLD': 1.0, 'PLATINUM': 1.0, 'DIAMOND': 1.0}/1k | notice NONE
+easyapi/google-news-scraper | Google News Scraper — Headlines by Keywo | users 2806 30d 87 | rating 4.26(10) | PPE result=5.0/1k; Actor Start=90.0/1k | notice NONE
+architjn/yahoo-finance | Yahoo Finance - Full stock info, news, c | users 992 30d 64 | rating 4.68(6) | PPE Actor Start=0.05/1k; result=0.9/1k | notice NONE
+automation-lab/google-news-scraper | Google News Scraper | users 982 30d 238 | rating 0(0) | PPE Run started=5.0/1k; Article scraped={'FREE': 2.3, 'BRONZE': 2.0, 'SILVER': 1.56, 'GOLD': 1.2, 'PLATINUM': 0.8, 'DIAMOND': 0.56}/1k | notice NONE
+scrapestorm/google-news-scraper-fast-cheap-pay-per-results | Google News Scraper Fast & cheap ⭐ (Pay  | users 770 30d 11 | rating 3.66(21) | PPE result=4.99/1k | notice NONE
+epctex/google-news-scraper | Google News Scraper | users 625 30d 12 | rating 5(8) | FREE | notice NONE
+memo23/google-news-scraper | Google News Scraper · Full Article Bodie | users 201 30d 51 | rating 5(3) | PPE result={'FREE': 2.5, 'BRONZE': 2.37, 'SILVER': 2.25, 'GOLD': 2.13, 'PLATINUM': 2.13, 'DIAMOND': 2.13}/1k; Url Resolved={'FREE': 0.5, 'BRONZE': 0.47, 'SILVER': 0.45, 'GOLD': 0.42, 'PLATINUM': 0.42, 'DIAMOND': 0.42}/1k; Body enriched={'FREE': 0.5, 'BRONZE': 0.47, 'SILVER': 0.45, 'GOLD': 0.42, 'PLATINUM': 0.42, 
+piotrv1001/bloomberg-category-news-scraper | Bloomberg News Scraper - Articles by Cat | users 103 30d 18 | rating 5(1) | PPE Actor Start=0.05/1k; result=3.0/1k; Article text=2.0/1k | notice NONE
+
+=== website content crawler (total 20)
+apify/website-content-crawler | Website Content Crawler | users 183153 30d 11865 | rating 4.59(235) | FREE | notice NONE
+6sigmag/fast-website-content-crawler | Fast Website Content Crawler | users 4806 30d 109 | rating 4.9(7) | PPE Actor Start=1.5/1k; result=3.0/1k | notice NONE
+6sigmag/deep-website-content-crawler | Deep Website Content Crawler | users 1135 30d 6 | rating 3(1) | PPE result=8.88/1k | notice NONE
+datascoutapi/website-content-crawler-pro | Website Content Crawler Pro | users 575 30d 3 | rating 3.66(3) | PPE result={'FREE': 2.99, 'BRONZE': 2.99, 'SILVER': 2.98, 'GOLD': 2.97, 'PLATINUM': 2.97, 'DIAMOND': 2.97}/1k | notice NONE
+xtech/news-source-crawler | Website Content Crawler | Markdown for R | users 452 30d 8 | rating 4.76(3) | PPE Actor Start=0.05/1k; result=1.5625/1k | notice NONE
+pumpkinapi/website-content-crawler | Website Content Crawler | users 343 30d 330 | rating 5(2) | PPE Actor Start=0.05/1k; Page={'FREE': 3.0, 'BRONZE': 2.7, 'SILVER': 2.4, 'GOLD': 2.1, 'PLATINUM': 2.1, 'DIAMOND': 2.1}/1k | notice NONE
+parseforge/website-content-crawler | Website Content Crawler - Markdown, 45 F | users 229 30d 25 | rating 0(0) | PPE result={'FREE': 25.0, 'BRONZE': 23.33, 'SILVER': 21.67, 'GOLD': 20.0, 'PLATINUM': 18.0, 'DIAMOND': 16.0}/1k; Actor Start={'FREE': 5.0, 'BRONZE': 4.81, 'SILVER': 4.63, 'GOLD': 4.45, 'PLATINUM': 4.45, 'DIAMOND': 4.45}/1k | notice NONE
+alizarin_refrigerator-owner/website-crawler | Website Content Crawler | users 148 30d 1 | rating 0(0) | PPE result=0.01/1k; Page Crawled=20.0/1k; Actor Start=100.0/1k | notice NONE
+cycha/website-content-crawler | Website Content Crawler for AI — Clean M | users 94 30d 2 | rating 0(0) | PPE page={'FREE': 2.0, 'BRONZE': 2.0, 'SILVER': 1.8, 'GOLD': 1.6, 'PLATINUM': 1.6, 'DIAMOND': 1.6}/1k; Actor Start=0.05/1k | notice NONE
+
+=== rag web browser (total 20)
+apify/rag-web-browser | RAG Web Browser | users 216304 30d 18796 | rating 4.66(35) | PPE Fetched page={'FREE': 2.28, 'BRONZE': 1.9, 'SILVER': 1.62, 'GOLD': 1.33, 'PLATINUM': 1.05, 'DIAMOND': 0.76}/1k; Search result={'FREE': 3.48, 'BRONZE': 2.9, 'SILVER': 2.47, 'GOLD': 2.03, 'PLATINUM': 1.6, 'DIAMOND': 1.16}/1k; Actor Start={'FREE': 0.225, 'BRONZE': 0.225, 'SILVER': 0.225, 'GOLD': 0.225, 'PLATINUM': 0.225, 'DIAMOND': 
+apify/web-scraper | Web Scraper | users 127650 30d 1319 | rating 4.71(100) | FREE | notice NONE
+epctex/traffic-generator | Traffic Generator (Youtube, Web, Etsy, B | users 46347 30d 426 | rating 4.25(25) | PPE Actor Start=0.05/1k; result=0.9/1k | notice NONE
+apify/ai-web-scraper | AI Web Scraper | users 10290 30d 146 | rating 4.86(15) | PPE Page extraction={'FREE': 30.0, 'BRONZE': 25.0, 'SILVER': 22.0, 'GOLD': 20.0, 'PLATINUM': 20.0, 'DIAMOND': 20.0}/1k; Actor Start=0.25/1k | notice NONE
+curious_coder/instant-web-scraper | Instant web data scraper - Scrape any we | users 2441 30d 28 | rating 4.94(4) | PPE Actor Start={'FREE': 5.0, 'BRONZE': 0.5, 'SILVER': 0.5, 'GOLD': 0.5, 'PLATINUM': 0.5, 'DIAMOND': 0.5}/1k; result={'FREE': 5.0, 'BRONZE': 1.0, 'SILVER': 1.0, 'GOLD': 1.0, 'PLATINUM': 1.0, 'DIAMOND': 1.0}/1k | notice NONE
+ecomscrape/cloudflare-web-scraper-ppe | Cloudflare Web Scraper (Pay per event) | users 451 30d 37 | rating 5(1) | PPE Bypass Cloudflare={'FREE': 1.0, 'BRONZE': 1.0, 'SILVER': 0.8, 'GOLD': 0.6, 'PLATINUM': 0.6, 'DIAMOND': 0.6}/1k; Result={'FREE': 1.5, 'BRONZE': 1.5, 'SILVER': 1.25, 'GOLD': 1.0, 'PLATINUM': 1.0, 'DIAMOND': 1.0}/1k | notice NONE
+pamberton/cloudflare-bypass | Cloudflare Bypass | users 234 30d 41 | rating 5(2) | PPE result=0.2/1k; Actor Start=0.05/1k | notice NONE
+shelvick/stealth-browser-agent | Stealth Browser Agent — Anti-Detect AI B | users 168 30d 23 | rating 0(0) | PPE Step completed={'FREE': 20.0, 'BRONZE': 19.0, 'SILVER': 18.0, 'GOLD': 17.0, 'PLATINUM': 17.0, 'DIAMOND': 17.0}/1k; Step completed (with proxy)={'FREE': 50.0, 'BRONZE': 47.5, 'SILVER': 45.0, 'GOLD': 42.5, 'PLATINUM': 42.5, 'DIAMOND': 42.5}/1k; Actor Start=0.05/1k; Premium step completed={'FREE': 60.0, 'BR
+hounderd/ai-web-crawler | AI Web Crawler | users 103 30d 5 | rating 0(0) | PPE page extracted=20.0/1k; Actor Start=0.05/1k | notice NONE
+
+=== twitter scraper (total 20)
+apidojo/tweet-scraper | Tweet Scraper V2 - X Scraper / Twitter S | users 137210 30d 11384 | rating 3.84(194) | PPE tweet={'FREE': 0.4, 'BRONZE': 0.4, 'SILVER': 0.4, 'GOLD': 0.4, 'PLATINUM': 0.4, 'DIAMOND': 0.4}/1k | notice NONE
+apidojo/twitter-scraper-lite | Twitter (X.com) Scraper Unlimited: No Li | users 60896 30d 2330 | rating 4.76(100) | PPE Search/Profile/List etc Query={'FREE': 16.0, 'BRONZE': 16.0, 'SILVER': 16.0, 'GOLD': 16.0, 'PLATINUM': 16.0, 'DIAMOND': 16.0}/1k; Single Tweet URL Query={'FREE': 50.0, 'BRONZE': 50.0, 'SILVER': 50.0, 'GOLD': 50.0, 'PLATINUM': 50.0, 'DIAMOND': 50.0}/1k; Dataset Item Tier 1={'FREE': 0.4, 'BRONZE': 0.4
+kaitoeasyapi/twitter-x-data-tweet-scraper-pay-per-result-cheapest | Tweet Scraper - Twitter Scraper & X Scra | users 47978 30d 6123 | rating 4.2(86) | PPE Tweet={'FREE': 0.14, 'BRONZE': 0.14, 'SILVER': 0.14, 'GOLD': 0.1, 'PLATINUM': 0.1, 'DIAMOND': 0.1}/1k | notice NONE
+xquik/x-tweet-scraper | X (Twitter) Tweet Scraper | $0.00015/Twe | users 13285 30d 4352 | rating 4.73(17) | PPE tweets={'FREE': 0.15, 'BRONZE': 0.15, 'SILVER': 0.15, 'GOLD': 0.15, 'PLATINUM': 0.15, 'DIAMOND': 0.15}/1k | notice NONE
+danek/twitter-scraper | Twitter Scraper | users 8462 30d 390 | rating 4.43(20) | PPE result={'FREE': 0.3, 'BRONZE': 0.28, 'SILVER': 0.26, 'GOLD': 0.24, 'PLATINUM': 0.24, 'DIAMOND': 0.24}/1k; Actor Start={'FREE': 0.1, 'BRONZE': 0.07, 'SILVER': 0.06, 'GOLD': 0.05, 'PLATINUM': 0.05, 'DIAMOND': 0.05}/1k | notice NONE
+altimis/scweet | Twitter Scraper - X Tweets, Profiles, Fo | users 3076 30d 670 | rating 4.85(10) | PPE Result row={'FREE': 0.3, 'BRONZE': 0.3, 'SILVER': 0.28, 'GOLD': 0.25, 'PLATINUM': 0.25, 'DIAMOND': 0.25}/1k; Actor Start={'FREE': 6.0, 'BRONZE': 6.0, 'SILVER': 6.0, 'GOLD': 6.0, 'PLATINUM': 6.0, 'DIAMOND': 6.0}/1k | notice NONE
+curious_coder/twitter-scraper | Twitter followers scraper | users 2696 30d 5 | rating 1.16(3) | PPE Actor Start=0.5/1k; result=0.5/1k | notice NONE
+xquik/x-reply-scraper | X (Twitter) Replies Scraper | $0.00015/R | users 1203 30d 342 | rating 5(5) | PPE replies={'FREE': 0.15, 'BRONZE': 0.15, 'SILVER': 0.15, 'GOLD': 0.15, 'PLATINUM': 0.15, 'DIAMOND': 0.15}/1k | notice NONE
+xquik/x-follower-scraper | X (Twitter) Followers Scraper | $0.00015 | users 962 30d 232 | rating 5(6) | PPE followers={'FREE': 0.15, 'BRONZE': 0.15, 'SILVER': 0.15, 'GOLD': 0.15, 'PLATINUM': 0.15, 'DIAMOND': 0.15}/1k | notice NONE
+
+=== hacker news (total 20)
+gentle_cloud/hacker-news-scraper | Hacker News Scraper | users 315 30d 73 | rating 0(0) | PPE result={'FREE': 0.2, 'BRONZE': 0.2, 'SILVER': 1.5, 'GOLD': 0.1, 'PLATINUM': 0.1, 'DIAMOND': 0.1}/1k | notice NONE
+epctex/hackernews-scraper | Hacker News Data Scraper | users 207 30d 11 | rating 5(7) | PPE Actor Start=0.05/1k; result=0.3/1k | notice NONE
+ryanclinton/hackernews-search | Hacker News Search — Stories, Comments & | users 196 30d 33 | rating 0(0) | PPE Story fetched={'FREE': 5.0, 'BRONZE': 2.35, 'SILVER': 1.75, 'GOLD': 1.2, 'PLATINUM': 0.9, 'DIAMOND': 0.9}/1k; Actor Start=0.05/1k | notice NONE
+flash_scraper/remote-job-aggregator | Remote Jobs Scraper | users 151 30d 25 | rating 0(0) | PPE Job={'FREE': 3.0, 'BRONZE': 2.7, 'SILVER': 2.4, 'GOLD': 2.1, 'PLATINUM': 2.1, 'DIAMOND': 2.1}/1k; Actor Start=0.05/1k | notice NONE
+nomad-agent/ml-ai-dev-bundle | Machine Learning & AI Jobs Scraper: 10 B | users 131 30d 71 | rating 0(0) | PPE Job result={'FREE': 0.2, 'BRONZE': 0.2, 'SILVER': 0.15, 'GOLD': 0.1, 'PLATINUM': 0.1, 'DIAMOND': 0.1}/1k; Actor start=0.05/1k | notice NONE
+halilc4/research-tools-mcp | Research Tools Mcp | users 121 30d 10 | rating 1(1) | PPE Actor Start=0.05/1k; result=0.01/1k; Free Tool=5.0/1k; Standard=10.0/1k; LLM Basic=15.0/1k; LLM Brand=20.0/1k; LLM Compare=30.0/1k | notice NONE
+logiover/hacker-news-who-is-hiring-scraper | Hacker News Who Is Hiring Scraper – Jobs | users 84 30d 14 | rating 0(0) | PPE result={'FREE': 3.5, 'BRONZE': 3.0, 'SILVER': 2.5, 'GOLD': 1.99, 'PLATINUM': 1.99, 'DIAMOND': 1.99}/1k; Actor Start=0.05/1k | notice NONE
+shahidirfan/hacker-news-data-scraper | Hacker News Data Scraper | users 58 30d 2 | rating 5.0(2) | PPE result=0.9/1k; Actor Start=0.05/1k | notice NONE
+nexgendata/hacker-news-scraper | Hacker News Trends — Topic, Engagement & | users 51 30d 0 | rating 0(0) | PPE Story record=50.0/1k; Actor Start=0.05/1k | notice NONE
+
+=== stocktwits (total 20)
+automation-lab/stocktwits-scraper | Stocktwits Scraper: Messages, Sentiment  | users 266 30d 43 | rating 0(0) | PPE Run started=5.0/1k; Message scraped={'FREE': 0.9, 'BRONZE': 0.9, 'SILVER': 0.81, 'GOLD': 0.72, 'PLATINUM': 0.72, 'DIAMOND': 0.72}/1k; Symbol result scraped={'FREE': 0.9, 'BRONZE': 0.9, 'SILVER': 0.81, 'GOLD': 0.72, 'PLATINUM': 0.72, 'DIAMOND': 0.72}/1k | notice NONE
+maximedupre/stocktwits-scraper | Stocktwits Scraper | users 57 30d 24 | rating 0(0) | PPE Message/symbol={'FREE': 0.15, 'BRONZE': 0.05, 'SILVER': 0.05, 'GOLD': 0.05, 'PLATINUM': 0.05, 'DIAMOND': 0.05}/1k | notice NONE
+shahidirfan/stocktwits-sentiment-scraper | Stocktwits Sentiment Scraper | users 54 30d 8 | rating 5(2) | PPE result={'FREE': 1.0, 'BRONZE': 0.93, 'SILVER': 0.87, 'GOLD': 0.8, 'PLATINUM': 0.8, 'DIAMOND': 0.8}/1k; Actor Start=0.05/1k | notice NONE
+zhorex/xueqiu-scraper | Xueqiu Scraper — Chinese Stock Discussio | users 37 30d 4 | rating 5(1) | PPE Actor Start=0.05/1k; Post extracted={'FREE': 5.0, 'BRONZE': 5.0, 'SILVER': 4.0, 'GOLD': 3.5, 'PLATINUM': 3.5, 'DIAMOND': 3.5}/1k; Ticker quote resolved={'FREE': 2.0, 'BRONZE': 2.0, 'SILVER': 1.6, 'GOLD': 1.4, 'PLATINUM': 1.4, 'DIAMOND': 1.4}/1k; User profile extracted={'FREE': 5.0, 'BRONZE': 5.0, 'SILVER': 4.0, 'GO
+saswave/stocktwits-stock-ticker-news-scraper | Stocktwits Stock Ticker & News Scraper | users 35 30d 1 | rating 0(0) | PPE Actor Start=0.05/1k; result=1.0/1k | notice NONE
+fetch_cat/stocktwits-scraper | Stocktwits Scraper | users 17 30d 6 | rating 0(0) | PPE Run started=5.0/1k; Message scraped={'FREE': 0.06, 'BRONZE': 0.052, 'SILVER': 0.041, 'GOLD': 0.031, 'PLATINUM': 0.021, 'DIAMOND': 0.015}/1k | notice NONE
+fetchfinch/stocktwits-watchlist-sentiment-monitor | Stocktwits Sentiment Scraper & Alerts | users 4 30d 2 | rating 0(0) | PPE Actor Start=0.05/1k; Watchlist result=1.5/1k | notice NONE
+sheshinmcfly/stocktwits-scraper | StockTwits Scraper | users 4 30d 1 | rating 0(0) | PPE Actor Start=0.05/1k; Result=1.0/1k | notice NONE
+brick_joey_yto/stocktwits-scraper | StockTwits Scraper — Cashtag Sentiment & | users 3 30d 2 | rating 0(0) | PPE Result=1.0/1k | notice NONE
+
+=== tradingview (total 20)
+viralanalyzer/tradingview-screener | TradingView Screener — Stock Signals & M | users 399 30d 18 | rating 5.0(4) | PPE Stock scanned with technical analysis={'FREE': 50.0, 'BRONZE': 50.0, 'SILVER': 37.5, 'GOLD': 26.25, 'PLATINUM': 15.75, 'DIAMOND': 9.45}/1k | notice NONE
+zhorex/tradingview-scraper | TradingView Stock Screener & Market Data | users 190 30d 14 | rating 0(0) | PPE Actor Start=0.05/1k; Data point scraped=10.0/1k | notice NONE
+automation-lab/tradingview-scraper | TradingView Stock Screener Scraper | users 96 30d 11 | rating 0(0) | PPE Run started=5.0/1k; Ticker scraped={'FREE': 1.0, 'BRONZE': 1.0, 'SILVER': 0.9, 'GOLD': 0.8, 'PLATINUM': 0.8, 'DIAMOND': 0.8}/1k | notice NONE
+scrapemint/tradingview-ideas-scraper | TradingView Ideas Intelligence Feed (No  | users 83 30d 4 | rating 0(0) | PPE Trade idea row=6.0/1k | notice NONE
+amethys/tv-symbol-detail | TradingView Symbol Detail Scraper - Full | users 51 30d 23 | rating 0(0) | PPE Actor Start=0.05/1k; result=5.0/1k | notice NONE
+scrapix/tradingview-screener | TradingView Screener | users 45 30d 19 | rating 0(0) | PPE Actor Start=0.05/1k; result=0.02/1k | notice NONE
+parseforge/tradingview-ideas-scraper | TradingView Ideas Scraper | users 18 30d 0 | rating 0(0) | PPE result={'FREE': 21.0, 'BRONZE': 20.33, 'SILVER': 19.67, 'GOLD': 19.0, 'PLATINUM': 17.1, 'DIAMOND': 15.2}/1k | notice NONE
+deadheadt/tradingview-mcp-server-41-tools | TradingView MCP Server — 41 Tools | users 17 30d 1 | rating 0(0) | PPE Light data read=1.0/1k; Technical analysis={'FREE': 50.0, 'BRONZE': 50.0, 'SILVER': 30.0, 'GOLD': 8.0, 'PLATINUM': 8.0, 'DIAMOND': 8.0}/1k; Bulk scan or history={'FREE': 70.0, 'BRONZE': 47.0, 'SILVER': 24.0, 'GOLD': 1.0, 'PLATINUM': 1.0, 'DIAMOND': 1.0}/1k | notice NONE
+khadinakbar/tradingview-scraper | TradingView Scraper: Screener, Technical | users 14 30d 2 | rating 0(0) | PPE Result returned={'FREE': 2.5, 'BRONZE': 2.2, 'SILVER': 2.0, 'GOLD': 1.8, 'PLATINUM': 1.8, 'DIAMOND': 1.8}/1k; Actor Start=0.05/1k | notice NONE
+
+=== seeking alpha (total 20)
+pintostudio/youtube-transcript-scraper | Youtube Transcript Scraper | users 28597 30d 2617 | rating 3.72(49) | PPE result=10.0/1k | notice NONE
+devil_port369-owner/instagram-email-phone-scraper | Instagram Email Phone Scraper | users 1169 30d 19 | rating 1.66(14) | PPE Actor Start={'FREE': 50.0, 'BRONZE': 5.0, 'SILVER': 4.0, 'GOLD': 3.0, 'PLATINUM': 3.0, 'DIAMOND': 3.0}/1k; result={'FREE': 55.0, 'BRONZE': 2.9, 'SILVER': 2.5, 'GOLD': 2.0, 'PLATINUM': 2.0, 'DIAMOND': 2.0}/1k | notice NONE
+shahidirfan/Xing-Jobs-Scraper | Xing Jobs Scraper | users 1089 30d 217 | rating 4.85(11) | PPE result={'FREE': 1.0, 'BRONZE': 0.93, 'SILVER': 0.87, 'GOLD': 0.8, 'PLATINUM': 0.8, 'DIAMOND': 0.8}/1k; Actor Start=0.5/1k | notice NONE
+riceman/send-http-requests | Send HTTP requests | users 1044 30d 58 | rating 5(2) | PPE HTTP request sent=5.0/1k | notice NONE
+architjn/yahoo-finance | Yahoo Finance - Full stock info, news, c | users 992 30d 64 | rating 4.68(6) | PPE Actor Start=0.05/1k; result=0.9/1k | notice NONE
+smacient/google-keyword-planner-mcp | Google Keyword Planner MCP | users 772 30d 47 | rating 4.17(8) | PPE list_available_locations=8.0/1k; get_keyword_ideas=45.0/1k; get_historical_keyword_data=60.0/1k; get_month_over_month_analysis=80.0/1k | notice NONE
+theagents/trustpilot-reviews | Fast Trustpilot Reviews Scraper API | Tr | users 692 30d 61 | rating 5(7) | PPE review=0.5/1k | notice NONE
+memo23/dubizzle-search-listing-s-scraper | Dubizzle $0.95💰 Real Estate & Cars Searc | users 327 30d 57 | rating 4.48(3) | PPE result={'FREE': 0.95, 'BRONZE': 0.95, 'SILVER': 0.855, 'GOLD': 0.76, 'PLATINUM': 0.76, 'DIAMOND': 0.76}/1k; Actor Start=5.0/1k; Additional data=1.0/1k; Contact email found=50.0/1k | notice NONE
+muhammetakkurtt/crypto-twitter-tracker | Crypto Twitter Tracker | users 321 30d 6 | rating 4.81(6) | PPE Actor Initialization={'FREE': 20.0, 'BRONZE': 0.5, 'SILVER': 0.4, 'GOLD': 0.3, 'PLATINUM': 0.3, 'DIAMOND': 0.3}/1k; Twitter Event Delivery={'FREE': 50.0, 'BRONZE': 8.0, 'SILVER': 7.0, 'GOLD': 5.0, 'PLATINUM': 5.0, 'DIAMOND': 5.0}/1k | notice NONE
+
+=== medium (total 20)
+tri_angle/social-media-finder | Social Media Finder | users 9302 30d 150 | rating 4.57(40) | PPE Actor Start=1.0/1k; Result=2.0/1k | notice NONE
+delicious_zebu/contact-info-scraper-pay-per-result | Website Email & Contact Extractor - Phon | users 1224 30d 39 | rating 4.08(23) | PPE result={'FREE': 10.0, 'BRONZE': 8.0, 'SILVER': 8.0, 'GOLD': 8.0, 'PLATINUM': 8.0, 'DIAMOND': 8.0}/1k; Actor Start=0.05/1k | notice NONE
+moving_beacon-owner1/medium-scraper | Medium Scraper | users 609 30d 49 | rating 0(0) | PPE Actor Start=0.05/1k; result=10.0/1k | notice NONE
+automation-lab/social-media-profile-finder | Social Media Profile Finder | users 517 30d 32 | rating 4.02(2) | PPE Run started=35.0/1k; URL scanned={'FREE': 1.0, 'BRONZE': 1.0, 'SILVER': 0.9, 'GOLD': 0.8, 'PLATINUM': 0.8, 'DIAMOND': 0.8}/1k | notice NONE
+anshumanatrey/social-analyzer | Social Media Finder - Social Analyzer |  | users 412 30d 43 | rating 0(0) | PPE Profile found={'FREE': 5.0, 'BRONZE': 5.0, 'SILVER': 4.5, 'GOLD': 4.0, 'PLATINUM': 4.0, 'DIAMOND': 4.0}/1k | notice NONE
+agentx/all-video-scraper | All Video Scraper: Bilibili, Facebook, T | users 345 30d 26 | rating 4.59(6) | PPE Actor Usage=0.01/1k; Actor Start=10.0/1k; Metadata={'FREE': 90.0, 'BRONZE': 81.0, 'SILVER': 72.0, 'GOLD': 67.5, 'PLATINUM': 67.5, 'DIAMOND': 67.5}/1k; Download={'FREE': 280.0, 'BRONZE': 252.0, 'SILVER': 224.0, 'GOLD': 210.0, 'PLATINUM': 210.0, 'DIAMOND': 210.0}/1k | notice NONE
+ivanvs/medium-scraper | Medium Scraper | users 331 30d 3 | rating 4(1) | FREE | notice NONE
+automation-lab/medium-scraper | Medium Scraper | users 318 30d 13 | rating 0(0) | PPE Run started=5.0/1k; Article scraped={'FREE': 2.3, 'BRONZE': 2.0, 'SILVER': 1.56, 'GOLD': 1.2, 'PLATINUM': 0.8, 'DIAMOND': 0.56}/1k | notice NONE
+qpayre/medium-scraper | Medium Scraper | users 219 30d 1 | rating 3(1) | FREE | notice NONE
+
+=== substack (total 20)
+automation-lab/substack-scraper | Substack Scraper — Posts, Comments & New | users 950 30d 167 | rating 0(0) | PPE Run started=5.0/1k; Post scraped (metadata)={'FREE': 1.0, 'BRONZE': 1.0, 'SILVER': 0.9, 'GOLD': 0.8, 'PLATINUM': 0.8, 'DIAMOND': 0.8}/1k; Post scraped (with content)={'FREE': 2.0, 'BRONZE': 2.0, 'SILVER': 1.8, 'GOLD': 1.6, 'PLATINUM': 1.6, 'DIAMOND': 1.6}/1k; Comment scraped={'FREE': 0.5, 'BRONZE': 0.5
+brilliant_gum/substack-insights-scraper | Substack Scraper — Posts, Notes & Subscr | users 393 30d 15 | rating 0(0) | PPE Actor Start=10.0/1k; Entity scraped=15.0/1k | notice NONE
+fatihtahta/substack-scraper | Substack Scraper | All-In-One | users 311 30d 45 | rating 0(0) | PPE Results={'FREE': 2.5, 'BRONZE': 1.99, 'SILVER': 1.99, 'GOLD': 1.99, 'PLATINUM': 1.99, 'DIAMOND': 1.99}/1k | notice NONE
+easyapi/substack-posts-scraper | Substack Posts Scraper 📚 | users 299 30d 26 | rating 2.6(3) | PPE result=4.99/1k; Actor Start=90.0/1k | notice NONE
+sourabhbgp/substack-scraper | Substack Scraper: Posts, Comments & Note | users 171 30d 59 | rating 0(0) | PPE Actor Start=0.05/1k; Result=0.3/1k; Comment scraped=0.3/1k; Reactor or restacker scraped=0.2/1k | notice NONE
+contactminerlabs/substack-email-scraper---advanced-cheapest-reliable | Substack Email Scraper – Advanced, Cheap | users 155 30d 16 | rating 0(0) | PPE Actor Start=0.05/1k; result=9.99/1k | notice NONE
+easyapi/substack-leaderboard-scraper | Substack Leaderboard Scraper 📊 | users 120 30d 9 | rating 0(0) | PPE result=2.99/1k; Actor Start=90.0/1k | notice NONE
+cryptosignals/substack-scraper | Substack Scraper — Posts, Comments & New | users 91 30d 6 | rating 0(0) | PPE Result scraped=5.0/1k | notice NONE
+easyapi/substack-publications-scraper | Substack Publications Scraper 📚 | users 89 30d 1 | rating 1.83(2) | PPE result=2.99/1k; Actor Start=90.0/1k | notice NONE
+
+=== arxiv (total 20)
+automation-lab/pdf-text-extractor | PDF Text Extractor — PDF to Text, Pages  | users 764 30d 129 | rating 0(0) | PPE Run started={'FREE': 5.0, 'BRONZE': 5.0, 'SILVER': 5.0, 'GOLD': 5.0, 'PLATINUM': 5.0, 'DIAMOND': 5.0}/1k; PDF extracted={'FREE': 3.0, 'BRONZE': 3.0, 'SILVER': 2.7, 'GOLD': 2.4, 'PLATINUM': 2.4, 'DIAMOND': 2.4}/1k | notice NONE
+gochujang/pdf-text-extractor | PDF to Text Extractor - PDF Parser, PDF  | users 317 30d 29 | rating 0(0) | PPE Pdf Extracted=5.0/1k; Page Extracted=1.0/1k; Actor Start=1.0/1k | notice NONE
+code-node-tools/ai-news-updates-api | AI News API & Aggregator | users 81 30d 8 | rating 0(0) | PPE Actor Start=5.0/1k; result={'FREE': 2.0, 'BRONZE': 1.8, 'SILVER': 1.6, 'GOLD': 1.4, 'PLATINUM': 1.4, 'DIAMOND': 1.4}/1k | notice NONE
+mick-johnson/topic-radar | Topic Radar | users 76 30d 1 | rating 5(4) | PPE Actor Start=10.0/1k; result=5.001/1k | notice NONE
+nexgendata/academic-research-mcp-server | Academic Research MCP — arXiv & Scholar  | users 61 30d 13 | rating 0(0) | PPE Actor Start=0.05/1k; Tool call=20.0/1k | notice NONE
+easyapi/arxiv-search-scraper | arXiv Search Scraper 📚 | users 57 30d 4 | rating 0(0) | PPE result=2.99/1k; Actor Start=90.0/1k | notice NONE
+ryanclinton/arxiv-paper-search | ArXiv Preprint Paper Search | users 46 30d 5 | rating 0(0) | PPE Actor Start=0.05/1k; Paper fetched=2.0/1k | notice NONE
+labrat011/academic-paper-scraper | Academic Paper Scraper | users 46 30d 1 | rating 0(0) | PPE Actor Start=5.0/1k; result=5.0/1k | notice NONE
+themineworks/academic-research-mcp | Academic Research MCP | 6 Tools: OpenAle | users 39 30d 34 | rating 0(0) | PPE search_papers={'FREE': 62.5, 'BRONZE': 56.25, 'SILVER': 50.0, 'GOLD': 43.75, 'PLATINUM': 43.75, 'DIAMOND': 43.75}/1k; crossref_metadata={'FREE': 62.5, 'BRONZE': 56.25, 'SILVER': 50.0, 'GOLD': 43.75, 'PLATINUM': 43.75, 'DIAMOND': 43.75}/1k; search_preprints={'FREE': 50.0, 'BRONZE': 45.0, 'SILVER': 40.0, 
+
+=== ssrn (total 2)
+dadhalfdev/ssrn-scraper | SSRN Scraper | users 13 30d 1 | rating 0(0) | PPE Actor Start=0.05/1k; result={'FREE': 3.0, 'BRONZE': 2.5, 'SILVER': 2.0, 'GOLD': 1.5, 'PLATINUM': 1.5, 'DIAMOND': 1.5}/1k | notice NONE
+meticulous_sweetwilliam/ssrn-academic-preprints | SSRN Academic Preprints Scraper | users 2 30d 1 | rating 0(0) | PPE Actor Start=0.05/1k; result=80.0/1k | notice NONE
+
+=== podcast (total 20)
+memo23/video-audio-transcriber | Media Transcriber · Any URL, RSS & Podca | users 1078 30d 387 | rating 4.95(2) | PPE Actor Start=30.0/1k; Minute of media transcribed (legacy)=50.0/1k; Second of media transcribed={'FREE': 0.8, 'BRONZE': 0.8, 'SILVER': 0.72, 'GOLD': 0.64, 'PLATINUM': 0.64, 'DIAMOND': 0.64}/1k | notice NONE
+steadyfetch/media-transcriber | Video to Text — Podcast Transcription Sc | users 655 30d 305 | rating 0(0) | PPE Audio minute={'FREE': 6.0, 'BRONZE': 6.0, 'SILVER': 6.0, 'GOLD': 6.0, 'PLATINUM': 6.0, 'DIAMOND': 6.0}/1k | notice NONE
+easyapi/substack-posts-scraper | Substack Posts Scraper 📚 | users 299 30d 26 | rating 2.6(3) | PPE result=4.99/1k; Actor Start=90.0/1k | notice NONE
+ryanclinton/podcast-directory-scraper | Podcast Directory Scraper — Host Contact | users 228 30d 18 | rating 5(1) | PPE Actor Start=0.05/1k; Podcast scraped=50.0/1k | notice NONE
+firsthand/audio-video-transcription | Audio & Video to Text: Whisper YouTube & | users 172 30d 71 | rating 0(0) | PPE Actor Start=0.05/1k; Audio minute transcribed={'FREE': 5.0, 'BRONZE': 5.0, 'SILVER': 5.0, 'GOLD': 4.5, 'PLATINUM': 4.5, 'DIAMOND': 4.5}/1k; Speaker labels=3.0/1k; Translation=2.0/1k; AI summary and chapters=10.0/1k | notice NONE
+eliai/audio-transcriber-whisper | Audio to Text Transcription API: SRT & P | users 139 30d 23 | rating 0(0) | PPE Transcribed audio minutes={'FREE': 15.0, 'BRONZE': 14.5, 'SILVER': 14.0, 'GOLD': 14.0, 'PLATINUM': 14.0, 'DIAMOND': 14.0}/1k | notice NONE
+automation-lab/podcast-scraper | Podcast Scraper: Apple Podcasts Episodes | users 135 30d 13 | rating 5(1) | PPE Actor Start=5.0/1k; Podcast Scraped={'FREE': 1.15, 'BRONZE': 1.0, 'SILVER': 0.78, 'GOLD': 0.6, 'PLATINUM': 0.4, 'DIAMOND': 0.28}/1k; Episode Scraped={'FREE': 0.575, 'BRONZE': 0.5, 'SILVER': 0.39, 'GOLD': 0.3, 'PLATINUM': 0.2, 'DIAMOND': 0.14}/1k | notice NONE
+spokentext/spotify-podcast-transcript | Spotify Podcast Transcript: Apple, Deeze | users 104 30d 54 | rating 0(0) | PPE Actor Start=0.05/1k; result=0.01/1k; Audio minute transcribed={'FREE': 3.0, 'BRONZE': 2.7, 'SILVER': 2.4, 'GOLD': 2.1, 'PLATINUM': 2.1, 'DIAMOND': 2.1}/1k | notice NONE
+sourabhbgp/apple-podcast-scraper | Apple Podcasts Scraper: Reviews, Charts, | users 102 30d 26 | rating 0(0) | PPE Result=3.0/1k | notice NONE
+
+=== rss feed (total 20)
+apify/instagram-api-scraper | Instagram API Scraper | users 20023 30d 840 | rating 3.0(34) | PPE Result={'FREE': 2.3, 'BRONZE': 2.0, 'SILVER': 1.7, 'GOLD': 1.4, 'PLATINUM': 0.9, 'DIAMOND': 0.4}/1k; Actor start={'FREE': 1.0, 'BRONZE': 1.0, 'SILVER': 1.0, 'GOLD': 1.0, 'PLATINUM': 1.0, 'DIAMOND': 1.0}/1k; Search result={'FREE': 6.0, 'BRONZE': 5.0, 'SILVER': 4.3, 'GOLD': 3.5, 'PLATINUM': 2.3, 'DIAMOND': 1.1}/1k; Add-on: 
+lukaskrivka/article-extractor-smart | Smart Article Extractor | users 7802 30d 133 | rating 4.85(11) | FREE | notice NONE
+curious_coder/transfermarkt | Transfermarkt Scraper | users 2857 30d 14 | rating 0(0) | PPE Actor Start=0.05/1k; result=1.0/1k | notice NONE
+automation-lab/google-news-scraper | Google News Scraper | users 982 30d 238 | rating 0(0) | PPE Run started=5.0/1k; Article scraped={'FREE': 2.3, 'BRONZE': 2.0, 'SILVER': 1.56, 'GOLD': 1.2, 'PLATINUM': 0.8, 'DIAMOND': 0.56}/1k | notice NONE
+natanielsantos/udemy-courses-scraper | Udemy Courses Scraper | users 436 30d 17 | rating 4.92(3) | PPE Actor Start=0.05/1k; result={'FREE': 5.0, 'BRONZE': 2.99, 'SILVER': 2.4, 'GOLD': 2.2, 'PLATINUM': 2.2, 'DIAMOND': 2.2}/1k | notice NONE
+natanielsantos/lowe-s-scraper | Lowe's Scraper | users 241 30d 13 | rating 0(0) | FREE | notice NONE
+automation-lab/rss-feed-reader | RSS Feed Reader: RSS, Atom & JSON Feeds  | users 221 30d 40 | rating 0(0) | PPE Start=35.0/1k; Item parsed={'FREE': 1.15, 'BRONZE': 1.0, 'SILVER': 0.78, 'GOLD': 0.6, 'PLATINUM': 0.4, 'DIAMOND': 0.28}/1k | notice NONE
+santamaria-automations/rss-feed-reader | RSS & Atom Feed Reader - Monitor Any Fee | users 163 30d 69 | rating 0(0) | PPE Actor run started=1.0/1k; Feed parsed={'FREE': 2.0, 'BRONZE': 1.8, 'SILVER': 1.6, 'GOLD': 1.4, 'PLATINUM': 1.4, 'DIAMOND': 1.4}/1k | notice NONE
+natanielsantos/sainsbury-s-scraper | Sainsbury's Scraper | users 147 30d 5 | rating 5(2) | PPE Actor Start=0.05/1k; result={'FREE': 5.0, 'BRONZE': 3.96, 'SILVER': 3.77, 'GOLD': 3.29, 'PLATINUM': 3.29, 'DIAMOND': 3.29}/1k | notice NONE

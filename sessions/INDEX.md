@@ -1,0 +1,28 @@
+# All sessions (22)
+
+Updated 2026-12-07 14:05 by tools/sync_sessions.py. Newest first.
+
+| started (UTC) | project | session | messages |
+|---|---|---|---|
+| 2026-12-07 | R--PersonalProject | [इस क्लॉड एजेंट और मेमोरी में एक रूल सेट करो कि 4 बजे जितना भ](sessions/R--PersonalProject/2026-12-07_इस_कलड_एजट_और_ममर_म_एक_रल_सट_कर_क_4_बज_जतन_भ_0204f2a8.md) | 7 |
+| 2026-12-07 | R--PersonalProject | [./codexarix check the project and add the Claude setup. As a](sessions/R--PersonalProject/2026-12-07_codexarix_check_the_project_and_add_the_Claude_setup_As_a_2a068644.md) | 59 |
+| 2026-12-07 | R--PersonalProject | [all done?](sessions/R--PersonalProject/2026-12-07_all_done_df05c99a.md) | 35 |
+| 2026-12-07 | R--PersonalProject | [check the moneycontrol project?](sessions/R--PersonalProject/2026-12-07_check_the_moneycontrol_project_60215f5f.md) | 76 |
+| 2026-12-07 | R--PersonalProject-MoneyControl | [ये वाले project में क्या है, किस हिसाब से है, कितना है, सब क](sessions/R--PersonalProject-MoneyControl/2026-12-07_य_वल_project_म_कय_ह_कस_हसब_स_ह_कतन_ह_सब_क_af9f8757.md) | 2 |
+| 2026-12-07 | R--PersonalProject-MoneyControl | [hi](sessions/R--PersonalProject-MoneyControl/2026-12-07_hi_2430426f.md) | 7 |
+| 2026-12-07 | exported | [Export project session discussion](sessions/exported/2026-12-07_Export_project_session_discussion_b688b484.md) | 5 |
+| 2026-12-05 | exported | [Teacher-student: Claude grades Ollama, Ollama learns](sessions/exported/2026-12-05_Teacher-student_Claude_grades_Ollama_Ollama_learns_d6f120b7.md) | 29 |
+| 2026-12-04 | exported | [Database design for the trading brain](sessions/exported/2026-12-04_Database_design_for_the_trading_brain_2c84db50.md) | 61 |
+| 2026-12-04 | exported | [Codexarix AI: Workspace RAG (local code index)](sessions/exported/2026-12-04_Codexarix_AI_Workspace_RAG_local_code_index_67afe708.md) | 29 |
+| 2026-12-04 | exported | [Ollama setup, accuracy and self-learning](sessions/exported/2026-12-04_Ollama_setup_accuracy_and_self-learning_fe1a74e8.md) | 68 |
+| 2026-12-04 | exported | [CodexArix project](sessions/exported/2026-12-04_CodexArix_project_bc81b47c.md) | 19 |
+| 2026-12-04 | exported | [CodexArix](sessions/exported/2026-12-04_CodexArix_d155e4f3.md) | 20 |
+| 2026-12-04 | exported | [Project web app: move all artifacts into one site](sessions/exported/2026-12-04_Project_web_app_move_all_artifacts_into_one_site_68299411.md) | 74 |
+| 2026-12-04 | exported | [Local Ollama model: fine-tuning and GPU plan](sessions/exported/2026-12-04_Local_Ollama_model_fine-tuning_and_GPU_plan_bb3896a9.md) | 16 |
+| 2026-12-04 | exported | [Setting up Ollama locally](sessions/exported/2026-12-04_Setting_up_Ollama_locally_7ad70c82.md) | 43 |
+| 2026-12-04 | R--R-D | [Trading brain: गुरुवार research run (judge + strategy cards)](sessions/R--R-D/2026-12-04_Trading_brain_गरवर_research_run_judge__strategy_cards_48e605b1.md) | 2 |
+| 2026-12-03 | exported | [Trading environment: data, paper trading, APIs](sessions/exported/2026-12-03_Trading_environment_data_paper_trading_APIs_f5208673.md) | 23 |
+| 2026-12-02 | exported | [Tech radar for the trading brain: discuss and build](sessions/exported/2026-12-02_Tech_radar_for_the_trading_brain_discuss_and_build_c66114cf.md) | 115 |
+| 2026-12-02 | exported | [Local text-to-speech + speech-to-text tool: design talk](sessions/exported/2026-12-02_Local_text-to-speech__speech-to-text_tool_design_talk_698f0a4f.md) | 49 |
+| 2026-12-02 | exported | [Trading brain: build data collector](sessions/exported/2026-12-02_Trading_brain_build_data_collector_232a2cad.md) | 99 |
+| 2026-12-02 | exported | [Algo trading research knowledge base](sessions/exported/2026-12-02_Algo_trading_research_knowledge_base_617e083b.md) | 101 |

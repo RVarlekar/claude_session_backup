@@ -1,0 +1,971 @@
+total 83
+drwxr-xr-x 1 Developerpc-Rahul 197121     0 Dec  4 19:37 .
+drwxr-xr-x 1 Developerpc-Rahul 197121     0 Dec  4 19:37 ..
+-rw-r--r-- 1 Developerpc-Rahul 197121    60 Dec  4 19:37 .npmrc
+-rw-r--r-- 1 Developerpc-Rahul 197121    83 Dec  4 19:37 .vscodeignore
+-rw-r--r-- 1 Developerpc-Rahul 197121  1890 Dec  4 19:37 esbuild.mts
+drwxr-xr-x 1 Developerpc-Rahul 197121     0 Dec  4 19:37 media
+-rw-r--r-- 1 Developerpc-Rahul 197121 10400 Dec  4 19:37 package-lock.json
+-rw-r--r-- 1 Developerpc-Rahul 197121 35070 Dec  4 19:37 package.json
+drwxr-xr-x 1 Developerpc-Rahul 197121     0 Dec  4 19:37 src
+-rw-r--r-- 1 Developerpc-Rahul 197121   561 Dec  4 19:37 tsconfig.json
+a2a.ts
+actions.ts
+attachments.ts
+browser.ts
+extension.ts
+git.ts
+gitFormat.ts
+inline.ts
+ollama.ts
+participant.ts
+provider.ts
+retrieval.ts
+textToolCalls.ts
+tools.ts
+updates.ts
+welcome.ts
+{
+  "name": "codexarix-ai",
+  "displayName": "Codexarix AI",
+  "description": "Codexarix AI: private, on-device chat, code actions and inline suggestions.",
+  "version": "1.0.0",
+  "publisher": "codexarix",
+  "license": "MIT",
+  "icon": "media/icon.png",
+  "engines": {
+    "vscode": "^1.104.0"
+  },
+  "categories": [
+    "AI",
+    "Chat",
+    "Programming Languages"
+  ],
+  "capabilities": {
+    "virtualWorkspaces": true,
+    "untrustedWorkspaces": {
+      "supported": "limited",
+      "description": "A2A (build, review, challenge) needs a trusted workspace, because it runs git and the project's own build commands.",
+      "restrictedConfigurations": [
+        "codexarix.ai.a2a.buildCommand",
+        "codexarix.ai.a2a.testCommand"
+      ]
+    }
+  },
+  "extensionKind": [
+    "ui"
+  ],
+  "enabledApiProposals": [
+    "defaultChatParticipant",
+    "chatParticipantAdditions",
+    "contribSourceControlInputBoxMenu",
+    "chatReferenceBinaryData"
+  ],
+  "activationEvents": [
+    "onStartupFinished",
+    "onLanguageModelChatProvider:ollama"
+  ],
+  "main": "./out/extension",
+  "contributes": {
+    "languageModelChatProviders": [
+      {
+        "vendor": "ollama",
+        "displayName": "Codexarix AI"
+      }
+    ],
+    "chatParticipants": [
+      {
+        "id": "codexarix.ai",
+        "name": "codexarix",
+        "fullName": "Codexarix AI",
+        "description": "Ask about your code. Runs privately on your PC.",
+        "isDefault": true,
+        "modes": [
+          "ask",
+          "edit",
+          "agent"
+        ],
+        "isSticky": true,
+        "commands": [
+          {
+            "name": "explain",
+            "description": "Explain the selected code"
+          },
+          {
+            "name": "fix",
+            "description": "Find and fix bugs in the selected code"
+          },
+          {
+            "name": "tests",
+            "description": "Write unit tests for the selected code"
+          },
+          {
+            "name": "doc",
+            "description": "Add comments and doc comments to the selected code"
+          },
+          {
+            "name": "a2a",
+            "description": "Build, review and challenge your unpushed commits before pushing (A2A)"
+          },
+          {
+            "name": "changes",
+            "description": "Ask about your uncommitted git changes (the status and diff are attached)"
+          }
+        ]
+      }
+    ],
+    "commands": [
+      {
+        "command": "codexarix.ai.explain",
+        "title": "Explain",
+        "category": "Codexarix AI",
+        "icon": "$(sparkle)"
+      },
+      {
+        "command": "codexarix.ai.fix",
+        "title": "Fix",
+        "category": "Codexarix AI"
+      },
+      {
+        "command": "codexarix.ai.addComments",
+        "title": "Add Comments",
+        "category": "Codexarix AI"
+      },
+      {
+        "command": "codexarix.ai.writeTests",
+        "title": "Write Tests",
+        "category": "Codexarix AI"
+      },
+      {
+        "command": "codexarix.ai.showMenu",
+        "title": "Show Menu",
+        "category": "Codexarix AI"
+      },
+      {
+        "command": "codexarix.ai.selectChatModel",
+        "title": "Select Chat Model",
+        "category": "Codexarix AI"
+      },
+      {
+        "command": "codexarix.ai.selectCompletionModel",
+        "title": "Select Inline Suggestion Model",
+        "category": "Codexarix AI"
+      },
+      {
+        "command": "codexarix.ai.toggleInlineSuggestions",
+        "title": "Toggle Inline Suggestions",
+        "category": "Codexarix AI"
+      },
+      {
+        "command": "codexarix.ai.refreshModels",
+        "title": "Refresh Models",
+        "category": "Codexarix AI"
+      },
+      {
+        "command": "codexarix.ai.setUp",
+        "title": "Set Up Ollama and a Model",
+        "category": "Codexarix AI"
+      },
+      {
+        "command": "codexarix.checkForUpdates",
+        "title": "Check for Updates",
+        "category": "Codexarix"
+      },
+      {
+        "command": "codexarix.ai.a2a.run",
+        "title": "Run A2A Review (Build, Review, Challenge)",
+        "category": "Codexarix AI",
+        "icon": "$(checklist)"
+      },
+      {
+        "command": "codexarix.ai.a2a.installGate",
+        "title": "Install A2A Push Gate in This Repository",
+        "category": "Codexarix AI"
+      },
+      {
+        "command": "codexarix.ai.a2a.push",
+        "title": "Push After A2A",
+        "category": "Codexarix AI"
+      },
+      {
+        "command": "codexarix.ai.a2a.override",
+        "title": "Record A2A Pass Anyway",
+        "category": "Codexarix AI"
+      },
+      {
+        "command": "codexarix.ai.git.commitMessage",
+        "title": "Write Commit Message",
+        "category": "Codexarix AI",
+        "icon": "$(sparkle)"
+      }
+    ],
+    "submenus": [
+      {
+        "id": "codexarix.ai.editorContext",
+        "label": "Codexarix AI"
+      }
+    ],
+    "menus": {
+      "editor/context": [
+        {
+          "submenu": "codexarix.ai.editorContext",
+          "when": "editorHasSelection",
+          "group": "1_codexarix@1"
+        }
+      ],
+      "codexarix.ai.editorContext": [
+        {
+          "command": "codexarix.ai.explain",
+          "group": "1_ask@1"
+        },
+        {
+          "command": "codexarix.ai.writeTests",
+          "group": "1_ask@2"
+        },
+        {
+          "command": "codexarix.ai.fix",
+          "group": "2_edit@1"
+        },
+        {
+          "command": "codexarix.ai.addComments",
+          "group": "2_edit@2"
+        }
+      ],
+      "commandPalette": [
+        {
+          "command": "codexarix.ai.explain",
+          "when": "editorHasSelection"
+        },
+        {
+          "command": "codexarix.ai.fix",
+          "when": "editorHasSelection"
+        },
+        {
+          "command": "codexarix.ai.addComments",
+          "when": "editorHasSelection"
+        },
+        {
+          "command": "codexarix.ai.writeTests",
+          "when": "editorHasSelection"
+        },
+        {
+          "command": "codexarix.ai.a2a.push",
+          "when": "false"
+        },
+        {
+          "command": "codexarix.ai.a2a.override",
+          "when": "false"
+        },
+        {
+          "command": "codexarix.ai.git.commitMessage",
+          "when": "isWorkspaceTrusted"
+        }
+      ],
+      "scm/title": [
+        {
+          "command": "codexarix.ai.a2a.run",
+          "when": "scmProvider == git",
+          "group": "navigation@9"
+        }
+      ],
+      "scm/inputBox": [
+        {
+          "command": "codexarix.ai.git.commitMessage",
+          "when": "scmProvider == git && isWorkspaceTrusted"
+        }
+      ]
+    },
+    "configuration": {
+      "title": "Codexarix AI",
+      "properties": {
+        "codexarix.ai.endpoint": {
+          "type": "string",
+          "default": "http://127.0.0.1:11434",
+          "description": "Address of the local AI engine (Ollama) that runs Codexarix AI."
+        },
+        "codexarix.ai.checkForUpdates": {
+          "type": "boolean",
+          "default": true,
+          "description": "Once a day, check GitHub Releases for a newer Codexarix Code and say so, with a link to download it. Nothing is installed by itself; the request carries no identifiers (GitHub sees only the request itself)."
+        },
+        "codexarix.ai.chatModel": {
+          "type": "string",
+          "default": "qwen3-coder:30b",
+          "description": "Model used for chat and code actions. If it is not installed, the best installed code model is used."
+        },
+        "codexarix.ai.completionModel": {
+          "type": "string",
+          "default": "qwen2.5-coder:1.5b",
+          "description": "Model used for inline suggestions. A small model with fill-in-the-middle support keeps suggestions fast."
+        },
+        "codexarix.ai.embeddingModel": {
+          "type": "string",
+          "default": "nomic-embed-text",
+          "description": "Embedding model used to find the parts of a large attached file that are about the question. Without it installed, such a file is cut at its start."
+        },
+        "codexarix.ai.chatContextLength": {
+          "type": "number",
+          "default": 8192,
+          "minimum": 2048,
+          "description": "Context window (tokens) for chat. Larger values allow bigger files but use more memory and make answers start later. Chat uses the larger of this and the Agent mode context, because Ollama reloads the whole model whenever the context size changes."
+        },
+        "codexarix.ai.keepAlive": {
+          "type": "string",
+          "default": "30m",
+          "description": "How long a model stays in memory after its last use, for example \"30m\" or \"2h\"."
+        },
+        "codexarix.ai.inlineSuggestions.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show AI suggestions as grey text while typing."
+        },
+        "codexarix.ai.inlineSuggestions.debounceMs": {
+          "type": "number",
+          "default": 250,
+          "minimum": 0,
+          "description": "Pause in typing (milliseconds) before an inline suggestion is requested."
+        },
+        "codexarix.ai.agent.maxSteps": {
+          "type": "number",
+          "default": 25,
+          "minimum": 1,
+          "description": "Maximum tool-using steps Codexarix AI takes for one request in Agent mode."
+        },
+        "codexarix.ai.agent.contextLength": {
+          "type": "number",
+          "default": 16384,
+          "minimum": 4096,
+          "description": "Context window (tokens) needed in Agent mode, where file contents and command output fill the conversation. Ask and Edit use the same size, so switching modes does not reload the model."
+        },
+        "codexarix.ai.agent.commandTimeoutSeconds": {
+          "type": "number",
+          "default": 120,
+          "minimum": 5,
+          "description": "How long a command run by the agent may take before it is stopped."
+        },
+        "codexarix.ai.modelNames": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          },
+          "default": {},
+          "markdownDescription": "Names shown for local models, as `{ \"<ollama model>\": \"<name>\" }`. Built-in names: qwen3-coder:30b = RJ-1 Pro, qwen2.5-coder:7b = RJ-2 Coder, qwen2.5-coder:1.5b = RJ-3 Fast, llama3.1:8b = RJ-4 General, gemma3:4b = RJ-5 Lite, blender-builder = RJ-6 Blender, ceh-recon = RJ-7 Recon, ceh-tutor = RJ-8 Tutor, nomic-embed-text = RJ-9 Embed. Ollama itself keeps the original names."
+        },
+        "codexarix.ai.a2a.buildCommand": {
+          "type": [
+            "string",
+            "array"
+          ],
+          "default": "",
+          "scope": "resource",
+          "markdownDescription": "Command (or list of commands) A2A runs as its build stage, in the repository root (for example `npm run compile`). When empty, A2A runs the type-check or build of each project that has changed files (`npm run typecheck`, `tsc --noEmit`, `dotnet build`, …), or the `build` command in `.claude/a2a.json`.",
+          "items": {
+            "type": "string"
+          }
+        },
+        "codexarix.ai.a2a.testCommand": {
+          "type": [
+            "string",
+            "array"
+          ],
+          "default": "",
+          "scope": "resource",
+          "markdownDescription": "Command (or list of commands) A2A runs after the build to test the change (for example `npm test`). When empty, the `test` command in `.claude/a2a.json` is used, if any.",
+          "items": {
+            "type": "string"
+          }
+        },
+        "codexarix.ai.a2a.reviewModel": {
+          "type": "string",
+          "default": "",
+          "markdownDescription": "Ollama model for the A2A review stage. When empty, the chat model is used."
+        },
+        "codexarix.ai.a2a.challengeModel": {
+          "type": "string",
+          "default": "",
+          "markdownDescription": "Ollama model for the A2A challenge stage, which checks the review's findings. A different model from the review gives a more independent check. When empty, the review model is used."
+        },
+        "codexarix.ai.a2a.buildTimeoutSeconds": {
+          "type": "number",
+          "default": 900,
+          "minimum": 30,
+          "description": "How long each A2A build or test command may run before it is stopped."
+        },
+        "codexarix.ai.browser.channel": {
+          "type": "string",
+          "enum": [
+            "msedge",
+            "chrome",
+            "chromium"
+          ],
+          "default": "msedge",
+          "markdownDescription": "The browser the agent drives: an installed Microsoft Edge or Google Chrome, or Chromium downloaded with `npx playwright-core@1.61.1 install chromium` (the version this extension uses). It runs with its own profile, apart from your own browser."
+        },
+        "codexarix.ai.browser.headless": {
+          "type": "boolean",
+          "default": false,
+          "description": "Run the agent's browser without a window. With a window you can watch it and sign in to sites yourself."
+        },
+        "codexarix.ai.visionModel": {
+          "type": "string",
+          "default": "",
+          "description": "The local model that looks at screenshots, for example gemma3:4b. Empty: the first installed model that can see images."
+        },
+        "codexarix.ai.git.commitMessageModel": {
+          "type": "string",
+          "default": "",
+          "markdownDescription": "Ollama model that writes commit messages (the sparkle button in the Source Control message box). When empty, the chat model is used."
+        },
+        "codexarix.ai.git.commitMessageInstructions": {
+          "type": "string",
+          "default": "",
+          "markdownDescription": "Extra rules for written commit messages, for example `Use Conventional Commits (feat:, fix:, docs:).` Without them, the style of the repository's recent commits is followed."
+        }
+      }
+    },
+    "languageModelTools": [
+      {
+        "name": "codexarix_readFile",
+        "displayName": "Read File",
+        "toolReferenceName": "readFile",
+        "canBeReferencedInPrompt": true,
+        "icon": "$(file)",
+        "userDescription": "Read a file in the workspace",
+        "modelDescription": "Read a text file from the workspace, with line numbers. Use startLine/endLine for long files.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "path": {
+              "type": "string",
+              "description": "File path relative to the workspace folder"
+            },
+            "startLine": {
+              "type": "number",
+              "description": "First line to read (1-based)"
+            },
+            "endLine": {
+              "type": "number",
+              "description": "Last line to read (inclusive)"
+            }
+          },
+          "required": [
+            "path"
+          ]
+        }
+      },
+      {
+        "name": "codexarix_listDirectory",
+        "displayName": "List Folder",
+        "toolReferenceName": "listDirectory",
+        "canBeReferencedInPrompt": true,
+        "icon": "$(folder)",
+        "userDescription": "List a folder in the workspace",
+        "modelDescription": "List the files and subfolders of a folder in the workspace. Folders end with \"/\". Use \".\" for the workspace root.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "path": {
+              "type": "string",
+              "description": "Folder path relative to the workspace folder; \".\" for the root"
+            }
+          },
+          "required": [
+            "path"
+          ]
+        }
+      },
+      {
+        "name": "codexarix_findFiles",
+        "displayName": "Find Files",
+        "toolReferenceName": "findFiles",
+        "canBeReferencedInPrompt": true,
+        "icon": "$(search)",
+        "userDescription": "Find files by name or glob",
+        "modelDescription": "Find workspace files by glob pattern, for example \"**/*.cs\" or \"appsettings*.json\". Returns relative paths.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "pattern": {
+              "type": "string",
+              "description": "Glob pattern"
+            }
+          },
+          "required": [
+            "pattern"
+          ]
+        }
+      },
+      {
+        "name": "codexarix_searchText",
+        "displayName": "Search Text",
+        "toolReferenceName": "searchText",
+        "canBeReferencedInPrompt": true,
+        "icon": "$(search)",
+        "userDescription": "Search text in workspace files",
+        "modelDescription": "Search for text in workspace files (case-insensitive). Returns path:line: text for up to 100 matches.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "query": {
+              "type": "string",
+              "description": "Text or regular expression to search for"
+            },
+            "isRegex": {
+              "type": "boolean",
+              "description": "Treat query as a regular expression"
+            },
+            "include": {
+              "type": "string",
+              "description": "Optional glob to limit the files, e.g. \"src/**/*.ts\""
+            }
+          },
+          "required": [
+            "query"
+          ]
+        }
+      },
+      {
+        "name": "codexarix_createFile",
+        "displayName": "Create File",
+        "toolReferenceName": "createFile",
+        "canBeReferencedInPrompt": true,
+        "icon": "$(new-file)",
+        "userDescription": "Create or overwrite a file (asks first)",
+        "modelDescription": "Create a new file, or overwrite an existing file completely, with the given content. Prefer codexarix_editFile for changes to existing files. The user must approve.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "path": {
+              "type": "string",
+              "description": "File path relative to the workspace folder"
+            },
+            "content": {
+              "type": "string",
+              "description": "Complete file content"
+            }
+          },
+          "required": [
+            "path",
+            "content"
+          ]
+        }
+      },
+      {
+        "name": "codexarix_editFile",
+        "displayName": "Edit File",
+        "toolReferenceName": "editFile",
+        "canBeReferencedInPrompt": true,
+        "icon": "$(edit)",
+        "userDescription": "Change part of a file (asks first)",
+        "modelDescription": "Replace one exact, unique snippet of an existing file with new text. oldText must be copied exactly from the file (same indentation), and must appear only once. The user must approve.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "path": {
+              "type": "string",
+              "description": "File path relative to the workspace folder"
+            },
+            "oldText": {
+              "type": "string",
+              "description": "Exact existing text to replace"
+            },
+            "newText": {
+              "type": "string",
+              "description": "Replacement text"
+            }
+          },
+          "required": [
+            "path",
+            "oldText",
+            "newText"
+          ]
+        }
+      },
+      {
+        "name": "codexarix_runCommand",
+        "displayName": "Run Command",
+        "toolReferenceName": "runCommand",
+        "canBeReferencedInPrompt": true,
+        "icon": "$(terminal)",
+        "userDescription": "Run a terminal command (asks first)",
+        "modelDescription": "Run a shell command (PowerShell on Windows) in the workspace and return its output and exit code. Use for building, testing, installing packages or running scripts. Avoid interactive or never-ending commands. The user must approve.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "command": {
+              "type": "string",
+              "description": "The command line to run"
+            },
+            "cwd": {
+              "type": "string",
+              "description": "Optional working folder relative to the workspace folder"
+            }
+          },
+          "required": [
+            "command"
+          ]
+        }
+      },
+      {
+        "name": "codexarix_a2aReview",
+        "displayName": "A2A Review",
+        "toolReferenceName": "a2aReview",
+        "canBeReferencedInPrompt": true,
+        "icon": "$(checklist)",
+        "userDescription": "Build, review and challenge the unpushed commits before a push (asks first)",
+        "modelDescription": "Run A2A on the commits that are not pushed yet: build the changed projects, review the diff, and challenge the findings. Must report PASS before any git push; git push is refused until it does. Commit your work first. On FAIL, fix the \"Must fix before push\" items, commit, and run it again.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "intent": {
+              "type": "string",
+              "description": "What the change is for, in the user's words"
+            },
+            "cwd": {
+              "type": "string",
+              "description": "Optional folder of the repository, relative to the workspace folder (the same folder you will push from)"
+            }
+          }
+        }
+      },
+      {
+        "name": "codexarix_browserOpen",
+        "displayName": "Open Web Page",
+        "toolReferenceName": "browserOpen",
+        "canBeReferencedInPrompt": true,
+        "icon": "$(globe)",
+        "userDescription": "Open a web page in the Codexarix AI browser window",
+        "modelDescription": "Open a web address in the browser window (or \"back\", \"forward\", \"reload\") and return the page as an outline in which every link, button and field has a ref like [e12]. Act on refs with codexarix_browserClick, codexarix_browserType and codexarix_browserSelect. The user confirms each new site.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "url": {
+              "type": "string",
+              "description": "An http or https address, or back, forward or reload"
+            },
+            "newTab": {
+              "type": "boolean",
+              "description": "Open it in a new tab"
+            }
+          },
+          "required": [
+            "url"
+          ]
+        }
+      },
+      {
+        "name": "codexarix_browserRead",
+        "displayName": "Read Web Page",
+        "toolReferenceName": "browserRead",
+        "canBeReferencedInPrompt": true,
+        "icon": "$(preview)",
+        "userDescription": "Read the current web page",
+        "modelDescription": "Read the current page again as an outline with refs. A long page comes in parts: pass part 2, 3 and so on.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "part": {
+              "type": "number",
+              "description": "Which part of a long page (1 is the start)"
+            }
+          }
+        }
+      },
+      {
+        "name": "codexarix_browserClick",
+        "displayName": "Click on Web Page",
+        "toolReferenceName": "browserClick",
+        "canBeReferencedInPrompt": true,
+        "icon": "$(target)",
+        "userDescription": "Click a link or button on the web page",
+        "modelDescription": "Click the link, button or other element with this ref from the latest outline; returns the page after the click. A link to another site, and a click that may submit, buy, send, share or delete, ask the user first.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "type": "string",
+              "description": "A ref from the latest page outline, for example \"e12\""
+            }
+          },
+          "required": [
+            "ref"
+          ]
+        }
+      },
+      {
+        "name": "codexarix_browserType",
+        "displayName": "Type on Web Page",
+        "toolReferenceName": "browserType",
+        "canBeReferencedInPrompt": true,
+        "icon": "$(keyboard)",
+        "userDescription": "Type into a field on the web page",
+        "modelDescription": "Type text into a field. It replaces what is in the field, unless append: true adds it at the end (use append to add to a long text). submit: true then presses Enter. Never for passwords or payment details: ask the user to type those in the browser window. Enter that may send or submit asks the user first.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "type": "string",
+              "description": "A ref from the latest page outline, for example \"e12\""
+            },
+            "text": {
+              "type": "string",
+              "description": "The text to type"
+            },
+            "submit": {
+              "type": "boolean",
+              "description": "Press Enter afterwards"
+            },
+            "append": {
+              "type": "boolean",
+              "description": "Add the text at the end instead of replacing the field"
+            }
+          },
+          "required": [
+            "ref",
+            "text"
+          ]
+        }
+      },
+      {
+        "name": "codexarix_browserSelect",
+        "displayName": "Choose on Web Page",
+        "toolReferenceName": "browserSelect",
+        "canBeReferencedInPrompt": true,
+        "icon": "$(list-selection)",
+        "userDescription": "Choose an option on the web page",
+        "modelDescription": "Choose an option, by its visible text, in the select box with this ref.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "ref": {
+              "type": "string",
+              "description": "A ref from the latest page outline, for example \"e12\""
+            },
+            "option": {
+              "type": "string",
+              "description": "The option to choose"
+            }
+          },
+          "required": [
+            "ref",
+            "option"
+          ]
+        }
+      },
+      {
+        "name": "codexarix_browserScreenshot",
+        "displayName": "Web Page Screenshot",
+        "toolReferenceName": "browserScreenshot",
+        "canBeReferencedInPrompt": true,
+        "icon": "$(device-camera)",
+        "userDescription": "Take a screenshot of the web page",
+        "modelDescription": "Save a screenshot of the current page. With a question, a local vision model looks at what the window shows and answers it (slow on a CPU; use it when the outline is not enough, for example for layout or images).",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "fullPage": {
+              "type": "boolean",
+              "description": "The whole page, not only the visible part"
+            },
+            "question": {
+              "type": "string",
+              "description": "What to look for on the screenshot"
+            }
+          }
+        }
+      },
+      {
+        "name": "codexarix_browserTabs",
+        "displayName": "Browser Tabs",
+        "toolReferenceName": "browserTabs",
+        "canBeReferencedInPrompt": true,
+        "icon": "$(multiple-windows)",
+        "userDescription": "List, switch or close browser tabs",
+        "modelDescription": "List the browser tabs, switch to one (returns its outline), or close one. Tabs are numbered from 1.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "action": {
+              "type": "string",
+              "enum": [
+                "list",
+                "switch",
+                "close"
+              ]
+            },
+            "tab": {
+              "type": "number",
+              "description": "The tab number, for switch and close"
+            }
+          },
+          "required": [
+            "action"
+          ]
+        }
+      },
+      {
+        "name": "codexarix_browserLog",
+        "displayName": "Web Page Errors",
+        "toolReferenceName": "browserLog",
+        "canBeReferencedInPrompt": true,
+        "icon": "$(debug-console)",
+        "userDescription": "Show the web page's errors",
+        "modelDescription": "The console errors, page errors and failed or error responses (method, address without query, status) of the current page.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {}
+        }
+      },
+      {
+        "name": "codexarix_gitStatus",
+        "displayName": "Git Status",
+        "toolReferenceName": "gitStatus",
+        "canBeReferencedInPrompt": true,
+        "icon": "$(source-control)",
+        "userDescription": "Show the branch and the changed files",
+        "modelDescription": "Show the git repository's branch, its upstream (commits ahead and behind), and the staged, not staged, untracked and conflicting files.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "cwd": {
+              "type": "string",
+              "description": "Optional folder of the repository, relative to the workspace folder. By default, the repository of the active file or the workspace folder."
+            }
+          }
+        }
+      },
+      {
+        "name": "codexarix_gitDiff",
+        "displayName": "Git Diff",
+        "toolReferenceName": "gitDiff",
+        "canBeReferencedInPrompt": true,
+        "icon": "$(diff)",
+        "userDescription": "Show the uncommitted changes as a diff",
+        "modelDescription": "Show a git diff. By default all uncommitted changes (staged and not); staged: true for only what is staged (what a commit would contain), staged: false for only what is not staged; ref to compare the working tree with a commit or branch, or a range such as main..HEAD for the changes of commits. A long diff is cut; pass path to see one file whole.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "staged": {
+              "type": "boolean",
+              "description": "true: staged changes only; false: changes not staged only; leave out for all uncommitted changes"
+            },
+            "ref": {
+              "type": "string",
+              "description": "A commit, branch or range to compare with, e.g. HEAD~1, main or main..HEAD"
+            },
+            "path": {
+              "type": "string",
+              "description": "Limit the diff to this file or folder, relative to the workspace folder"
+            },
+            "cwd": {
+              "type": "string",
+              "description": "Optional folder of the repository, relative to the workspace folder. By default, the repository of the active file or the workspace folder."
+            }
+          }
+        }
+      },
+      {
+        "name": "codexarix_gitLog",
+        "displayName": "Git Log",
+        "toolReferenceName": "gitLog",
+        "canBeReferencedInPrompt": true,
+        "icon": "$(history)",
+        "userDescription": "Show recent commits",
+        "modelDescription": "Show recent git commits, newest first: short hash, date, author, branch names and subject. Optionally of one file or folder, of another branch or range, and with the files each commit changed.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "count": {
+              "type": "number",
+              "description": "How many commits (default 10, at most 50)"
+            },
+            "ref": {
+              "type": "string",
+              "description": "A branch, commit or range, e.g. main or HEAD~5..HEAD (default: the current branch)"
+            },
+            "path": {
+              "type": "string",
+              "description": "Only commits that changed this file or folder, relative to the workspace folder"
+            },
+            "stat": {
+              "type": "boolean",
+              "description": "Also list the files each commit changed"
+            },
+            "cwd": {
+              "type": "string",
+              "description": "Optional folder of the repository, relative to the workspace folder. By default, the repository of the active file or the workspace folder."
+            }
+          }
+        }
+      },
+      {
+        "name": "codexarix_gitCommit",
+        "displayName": "Git Commit",
+        "toolReferenceName": "gitCommit",
+        "canBeReferencedInPrompt": true,
+        "icon": "$(git-commit)",
+        "userDescription": "Commit changes (asks first)",
+        "modelDescription": "Create a git commit with the given message. It commits what is staged; paths stages those files first, all: true stages every change (new, changed and deleted files) first. Look at the changes with codexarix_gitStatus and codexarix_gitDiff before writing the message. It never pushes. The user must approve.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "message": {
+              "type": "string",
+              "description": "The commit message: a summary line of at most 72 characters, then optionally a blank line and a body"
+            },
+            "paths": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "Files or folders to stage before committing, relative to the workspace folder"
+            },
+            "all": {
+              "type": "boolean",
+              "description": "Stage every change before committing"
+            },
+            "cwd": {
+              "type": "string",
+              "description": "Optional folder of the repository, relative to the workspace folder. By default, the repository of the active file or the workspace folder."
+            }
+          },
+          "required": [
+            "message"
+          ]
+        }
+      }
+    ]
+  },
+  "scripts": {
+    "compile": "gulp compile-extension:codexarix-ai",
+    "watch": "gulp watch-extension:codexarix-ai"
+  },
+  "devDependencies": {
+    "@types/node": "24.x",
+    "pdfjs-dist": "6.4.299"
+  },
+  "dependencies": {
+    "playwright-core": "1.61.1"
+  }
+}
+{
+	"extends": "../tsconfig.base.json",
+	"compilerOptions": {
+		"rootDir": "./src",
+		"outDir": "./out",
+		"typeRoots": [
+			"./node_modules/@types"
+		],
+		"types": [
+			"node"
+		]
+	},
+	"include": [
+		"src/**/*",
+		"../../src/vscode-dts/vscode.d.ts",
+		"../../src/vscode-dts/vscode.proposed.defaultChatParticipant.d.ts",
+		"../../src/vscode-dts/vscode.proposed.chatParticipantAdditions.d.ts",
+		"../../src/vscode-dts/vscode.proposed.languageModelThinkingPart.d.ts",
+		"../../src/vscode-dts/vscode.proposed.chatReferenceBinaryData.d.ts"
+	]
+}

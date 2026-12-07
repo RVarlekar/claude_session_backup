@@ -1,0 +1,1 @@
+{"agentType":"web-fetch","isBuiltIn":true,"description":"Find Claude Code context-window setting","toolUseId":"toolu_01MKWnu3ZNtk1V5iAtYjZC5e","spawnDepth":1,"requestShape":"foreground","requestNonInteractive":true,"model":"claude-haiku-5-5","modelNotNamed":true,"pickedEffortModel":"claude-opus-5-5","finished":true}
