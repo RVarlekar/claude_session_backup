@@ -32,6 +32,7 @@ SECRETS = [
     ("jwt", re.compile(r"eyJ[A-Za-z0-9_-]{10,}\.eyJ[A-Za-z0-9_-]{10,}\.[A-Za-z0-9_-]{10,}")),
     ("url-password", re.compile(r"(?<=://)[^\s:/@\"']+:[^\s@/\"']{3,}(?=@)")),
     ("secret", re.compile(r"(?i)((?:api[_-]?key|secret|token|password|passwd)[\"']?\s?[=:]\s?[\"']?)(?![<{$*]|your|REDACTED)[A-Za-z0-9_\-./+]{16,}")),
+    ("short-password", re.compile(r"(?i)(\b(?:password|passwd|pwd|pgpassword)\b[\"']?\s*[:=]\s*[\"']?)(?![<{$*]|your|REDACTED)[^\s\"`,;]{4,}")),
     ("email", re.compile(r"\b[A-Za-z0-9._%+-]+@(?!example\.(?:com|org)\b|anthropic\.com\b)[A-Za-z0-9.-]+\.[A-Za-z]{2,}\b")),
 ]
 
