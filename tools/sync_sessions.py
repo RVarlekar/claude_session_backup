@@ -37,7 +37,18 @@ SECRETS = [
 ]
 
 
+LITERALS_FILE = Path(__file__).with_name("redact_literals.local.txt")   # one known secret per line; gitignored, never pushed
+
+
+def _literals() -> list[str]:
+    if not LITERALS_FILE.exists():
+        return []
+    return sorted({x.strip() for x in LITERALS_FILE.read_text(encoding="utf-8").splitlines() if len(x.strip()) >= 4}, key=len, reverse=True)
+
+
 def redact(text: str) -> str:
+    for lit in _literals():
+        text = text.replace(lit, "[REDACTED-known-secret]")
     for kind, rx in SECRETS:
         if rx.groups:                                   # keep the name before the value ("token=" stays)
             text = rx.sub(lambda m, k=kind: m.group(1) + f"[REDACTED-{k}]", text)

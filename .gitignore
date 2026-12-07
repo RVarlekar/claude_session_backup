@@ -6,3 +6,4 @@ __pycache__/
 # test fixtures that look like real keys (fake values; GitHub push protection would refuse them). Readable copy: sessions/exported/*d6f120b7*
 session-export-1796613047066/d6f120b7-178e-4271-9349-e728f6add068.jsonl
 session-export-1796613047066/transcript.jsonl
+tools/redact_literals.local.txt
