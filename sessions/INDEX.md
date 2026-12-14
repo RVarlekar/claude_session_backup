@@ -1,9 +1,13 @@
-# All sessions (30)
+# All sessions (34)
 
-Updated 2026-12-12 15:50 by tools/sync_sessions.py. Newest first.
+Updated 2026-12-14 15:50 by tools/sync_sessions.py. Newest first.
 
 | started (UTC) | project | session | messages |
 |---|---|---|---|
+| 2026-12-14 | R--PersonalProject-MoneyControl | [ये वाली जो लोकल CI वाला जो सेटअप है वो ये जो फाइल अटैच की है](sessions/R--PersonalProject-MoneyControl/2026-12-14_य_वल_ज_लकल_CI_वल_ज_सटअप_ह_व_य_ज_फइल_अटच_क_ह_dce927d8.md) | 169 |
+| 2026-12-14 | R--PersonalProject-MoneyControl-lab | [﻿You are the day shift of the NSE research lab. Follow lab/C](sessions/R--PersonalProject-MoneyControl-lab/2026-12-14_You_are_the_day_shift_of_the_NSE_research_lab_Follow_labC_4d5154f6.md) | 3 |
+| 2026-12-14 | R--PersonalProject-MoneyControl | [जितनी भी फाइल शेयर किए उन सब का डेटा चेक करो और उस पर काम शु](sessions/R--PersonalProject-MoneyControl/2026-12-14_जतन_भ_फइल_शयर_कए_उन_सब_क_डट_चक_कर_और_उस_पर_कम_श_5234a3c4.md) | 57 |
+| 2026-12-11 | R--PersonalProject-local-ci-studio | [A2A और GitHub CI/CD पाइपलाइन अंतर](sessions/R--PersonalProject-local-ci-studio/2026-12-11_A2A_और_GitHub_CICD_पइपलइन_अतर_4c8d7dae.md) | 71 |
 | 2026-12-11 | R--PersonalProject | [ये वाली MD फाइल में जितनी भी चीज़ें हैं वो सारी बिल्ड करनी ह](sessions/R--PersonalProject/2026-12-11_य_वल_MD_फइल_म_जतन_भ_चज_ह_व_सर_बलड_करन_ह_95f3cabd.md) | 20 |
 | 2026-12-11 | R--PersonalProject-MoneyControl-lab | [﻿You are the day shift of the NSE research lab. Follow lab/C](sessions/R--PersonalProject-MoneyControl-lab/2026-12-11_You_are_the_day_shift_of_the_NSE_research_lab_Follow_labC_21968c0a.md) | 3 |
 | 2026-12-10 | R--PersonalProject | [hi](sessions/R--PersonalProject/2026-12-10_hi_25e3c72b.md) | 98 |
