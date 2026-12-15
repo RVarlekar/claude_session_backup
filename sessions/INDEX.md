@@ -1,13 +1,19 @@
-# All sessions (34)
+# All sessions (40)
 
-Updated 2026-12-14 15:50 by tools/sync_sessions.py. Newest first.
+Updated 2026-12-15 15:50 by tools/sync_sessions.py. Newest first.
 
 | started (UTC) | project | session | messages |
 |---|---|---|---|
-| 2026-12-14 | R--PersonalProject-MoneyControl | [ये वाली जो लोकल CI वाला जो सेटअप है वो ये जो फाइल अटैच की है](sessions/R--PersonalProject-MoneyControl/2026-12-14_य_वल_ज_लकल_CI_वल_ज_सटअप_ह_व_य_ज_फइल_अटच_क_ह_dce927d8.md) | 169 |
+| 2026-12-15 | R--PersonalProject-MoneyControl | [इस प्रोजेक्ट के लिए तो ऐसा कर सकते हैं कि जितने भी cmd वाले ](sessions/R--PersonalProject-MoneyControl/2026-12-15_इस_परजकट_क_लए_त_ऐस_कर_सकत_ह_क_जतन_भ_cmd_वल_e7c27eab.md) | 8 |
+| 2026-12-15 | R--PersonalProject-MoneyControl | [एक स्क्रिप्ट फाइल रेडी करो जो ये वाले सिस्टम के लिए होगी, जि](sessions/R--PersonalProject-MoneyControl/2026-12-15_एक_सकरपट_फइल_रड_कर_ज_य_वल_ससटम_क_लए_हग_ज_c891b28e.md) | 44 |
+| 2026-12-15 | R--PersonalProject-MoneyControl-lab | [﻿You are the day shift of the NSE research lab. Follow lab/C](sessions/R--PersonalProject-MoneyControl-lab/2026-12-15_You_are_the_day_shift_of_the_NSE_research_lab_Follow_labC_3f8f4414.md) | 3 |
+| 2026-12-14 | R--PersonalProject-local-ci-studio | [Jenkins CI/CD billing और usage](sessions/R--PersonalProject-local-ci-studio/2026-12-14_Jenkins_CICD_billing_और_usage_2d4bdf89.md) | 12 |
+| 2026-12-14 | R--PersonalProject-local-ci-studio | [Azure DevOps CI/CD billing और usage](sessions/R--PersonalProject-local-ci-studio/2026-12-14_Azure_DevOps_CICD_billing_और_usage_acae52b1.md) | 6 |
+| 2026-12-14 | R--PersonalProject-local-ci-studio | [A2A और GitHub CI/CD पाइपलाइन अंतर](sessions/R--PersonalProject-local-ci-studio/2026-12-14_A2A_और_GitHub_CICD_पइपलइन_अतर_9e19c6eb.md) | 49 |
+| 2026-12-14 | R--PersonalProject-MoneyControl | [प्रोजेक्ट लोकल CI सेटअप](sessions/R--PersonalProject-MoneyControl/2026-12-14_परजकट_लकल_CI_सटअप_dce927d8.md) | 336 |
 | 2026-12-14 | R--PersonalProject-MoneyControl-lab | [﻿You are the day shift of the NSE research lab. Follow lab/C](sessions/R--PersonalProject-MoneyControl-lab/2026-12-14_You_are_the_day_shift_of_the_NSE_research_lab_Follow_labC_4d5154f6.md) | 3 |
-| 2026-12-14 | R--PersonalProject-MoneyControl | [जितनी भी फाइल शेयर किए उन सब का डेटा चेक करो और उस पर काम शु](sessions/R--PersonalProject-MoneyControl/2026-12-14_जतन_भ_फइल_शयर_कए_उन_सब_क_डट_चक_कर_और_उस_पर_कम_श_5234a3c4.md) | 57 |
-| 2026-12-11 | R--PersonalProject-local-ci-studio | [A2A और GitHub CI/CD पाइपलाइन अंतर](sessions/R--PersonalProject-local-ci-studio/2026-12-11_A2A_और_GitHub_CICD_पइपलइन_अतर_4c8d7dae.md) | 71 |
+| 2026-12-14 | R--PersonalProject-MoneyControl | [जितनी भी फाइल शेयर किए उन सब का डेटा चेक करो और उस पर काम शु](sessions/R--PersonalProject-MoneyControl/2026-12-14_जतन_भ_फइल_शयर_कए_उन_सब_क_डट_चक_कर_और_उस_पर_कम_श_5234a3c4.md) | 151 |
+| 2026-12-11 | R--PersonalProject-local-ci-studio | [A2A और GitHub CI/CD पाइपलाइन अंतर](sessions/R--PersonalProject-local-ci-studio/2026-12-11_A2A_और_GitHub_CICD_पइपलइन_अतर_4c8d7dae.md) | 73 |
 | 2026-12-11 | R--PersonalProject | [ये वाली MD फाइल में जितनी भी चीज़ें हैं वो सारी बिल्ड करनी ह](sessions/R--PersonalProject/2026-12-11_य_वल_MD_फइल_म_जतन_भ_चज_ह_व_सर_बलड_करन_ह_95f3cabd.md) | 20 |
 | 2026-12-11 | R--PersonalProject-MoneyControl-lab | [﻿You are the day shift of the NSE research lab. Follow lab/C](sessions/R--PersonalProject-MoneyControl-lab/2026-12-11_You_are_the_day_shift_of_the_NSE_research_lab_Follow_labC_21968c0a.md) | 3 |
 | 2026-12-10 | R--PersonalProject | [hi](sessions/R--PersonalProject/2026-12-10_hi_25e3c72b.md) | 98 |
