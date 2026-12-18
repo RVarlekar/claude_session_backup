@@ -1,11 +1,13 @@
-# All sessions (47)
+# All sessions (49)
 
-Updated 2026-12-17 15:50 by tools/sync_sessions.py. Newest first.
+Updated 2026-12-18 15:50 by tools/sync_sessions.py. Newest first.
 
 | started (UTC) | project | session | messages |
 |---|---|---|---|
+| 2026-12-18 | r--PersonalProject-testCase1 | [how I can run the .sh file at terminal?](sessions/r--PersonalProject-testCase1/2026-12-18_how_I_can_run_the_sh_file_at_terminal_3e010ab8.md) | 45 |
+| 2026-12-18 | R--PersonalProject-MoneyControl-lab | [﻿You are the day shift of the NSE research lab. Follow lab/C](sessions/R--PersonalProject-MoneyControl-lab/2026-12-18_You_are_the_day_shift_of_the_NSE_research_lab_Follow_labC_e79125db.md) | 4 |
 | 2026-12-17 | R--PersonalProject-MoneyControl-lab | [﻿You are the day shift of the NSE research lab. Follow lab/C](sessions/R--PersonalProject-MoneyControl-lab/2026-12-17_You_are_the_day_shift_of_the_NSE_research_lab_Follow_labC_1a83f284.md) | 4 |
-| 2026-12-17 | r--PersonalProject-testCase1 | [sabse pahle yah donon file check kar lo ine donon file mein ](sessions/r--PersonalProject-testCase1/2026-12-17_sabse_pahle_yah_donon_file_check_kar_lo_ine_donon_file_mein_afd059bf.md) | 97 |
+| 2026-12-17 | r--PersonalProject-testCase1 | [sabse pahle yah donon file check kar lo ine donon file mein ](sessions/r--PersonalProject-testCase1/2026-12-17_sabse_pahle_yah_donon_file_check_kar_lo_ine_donon_file_mein_afd059bf.md) | 244 |
 | 2026-12-17 | r--PersonalProject-testCase1 | [where I can find the trsy folder in claude pannerl?](sessions/r--PersonalProject-testCase1/2026-12-17_where_I_can_find_the_trsy_folder_in_claude_pannerl_45917680.md) | 2 |
 | 2026-12-16 | R--PersonalProject-MoneyControl | [<pasted_content id="2072">](sessions/R--PersonalProject-MoneyControl/2026-12-16_pasted_content_id2072_6101c79a.md) | 38 |
 | 2026-12-16 | R--PersonalProject-postgres-sync | [PostgreSQL डेटाबेस डंप और रिस्टोर स्क्रिप्ट](sessions/R--PersonalProject-postgres-sync/2026-12-16_PostgreSQL_डटबस_डप_और_रसटर_सकरपट_e6729469.md) | 8 |
