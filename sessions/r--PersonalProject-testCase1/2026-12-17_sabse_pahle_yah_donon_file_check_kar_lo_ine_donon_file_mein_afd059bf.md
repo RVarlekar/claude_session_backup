@@ -1,6 +1,6 @@
 # sabse pahle yah donon file check kar lo ine donon file mein 
 
-session `afd059bf-3091-49a8-acec-b28010aa2f93` | 2026-12-17T01:16 -> 2026-12-18T10:07 (UTC) | 244 messages
+session `afd059bf-3091-49a8-acec-b28010aa2f93` | 2026-12-17T01:16 -> 2026-12-19T07:34 (UTC) | 269 messages
 
 ### USER 2026-12-17T01:16
 sabse pahle yah donon file check kar lo ine donon file mein kitne difference hai kya hai use hisab se kam shuru karna
@@ -1507,3 +1507,395 @@ Diff mein sirf nayi lines judi hain, aur dono files CRLF line endings mein hi ha
 
 ### CLAUDE 2026-12-18T10:07
 Docs ka push aur uska full check background mein chal raha hai. Lagbhag 16:00 tak khatam hona chahiye. Uske baad docs PR kholkar `main-dev` mein merge karunga.
+
+### CLAUDE 2026-12-18T10:23
+Docs ka full check bhi green hai (`fe033a3`, 15:53), aur `main-dev` (`a29bd47`) pehle se is branch mein hai. PR kholkar merge karta hoon.
+
+### CLAUDE 2026-12-18T10:23
+Aaj ka saara kaam 17:00 se pehle, 15:54 tak ho gaya. Teen PR `main-dev` mein merge hue, aur har ek ka full check green tha.
+
+| PR | Kya hai | Kaise jaancha |
+|---|---|---|
+| **#80 T004** | Naye `main-dev` ke saath joda; shanivaar ki release mein jaayega (aapka faisla) | Full check `212618e`: 2859 pass |
+| **#86 Square-off aur "close all"** | Real money ka stop aur target sirf taaza daam par jaancha jaata hai. Taaza daam na ho tab bhi position bechi jaati hai: market sell, jiska daam Paytm khud lagata hai, aur journal mein `NO FRESH PRICE OF OUR OWN` likha jaata hai. Paper ka niyam nahin badla. | Alag model (Sonnet) ne do round review kiya: pehle round mein 1 blocker aur 2 should-fix mile, sab theek kiye; doosre round mein APPROVE. Full check `5b25933` green |
+| **#87 Docs** | `BUILD_STATUS.md` aur work log mein aaj dopahar ke faisle | Full check `fe033a3` green |
+
+Review mein mili do kamiyan theek ki gayin:
+- **Purana test:** ek test abhi bhi purana niyam jaanch raha tha, use naye niyam ke hisaab se badla.
+- **Do threads ki takkar:** jab daemon ka apna pass aur aapka "close all" ek saath chalte, to:
+  - square-off bina kuch beche ruk sakta tha;
+  - taaza daam wali position par galat note lag sakta tha.
+
+Ab `main-dev` = `a2c4afc` aur `main` = `339e4cb` hai. `main` ko maine nahin chhua. Mera koi PR khula nahin hai; sirf #76 khula hai, jo mera banaya nahin.
+
+T004 ke sawaal mein maine pehle galat likha tha ki woh release se bahar rahega. Woh baat maine theek ki, aur aapne sahi jaankari par "merge now, ship it Saturday" chuna.
+
+**Shanivaar ki release se pehle aapke kaam:**
+- production DB ka backup;
+- server par taaza Paytm contract file (abhi ki 21 Nov ki hai, isliye real money ki har kharid mana ho jaati hai);
+- `main-dev` → `main` ki haan: weekday par 15:45 ke baad, aur jab live armed na ho.
+
+Naye worktrees `mc-wt\sqoff` aur `mc-wt\docs2` bhi baaki worktrees ki tarah wahin rakhe hain. Unme `.venv` junction hai, isliye aap kahenge tabhi saavdhani se hataunga.
+
+### USER 2026-12-18T14:29
+continue
+
+### CLAUDE 2026-12-18T14:29
+Abhi 19:59 baj rahe hain, yaani 16:00 ka auto-push chal chuka hoga. Uska nateeja dekhta hoon.
+
+### CLAUDE 2026-12-18T14:29
+16:00 ka auto-push chala. Sab projects OK hain, sirf **MoneyControl-lab** ka push fail hua. Log mein wajah dekhta hoon.
+
+### CLAUDE 2026-12-18T14:29
+Wajah: **MoneyControl-lab mein `.venv` nahin hai**, isliye pre-push check shuru hi nahin hua aur push ruk gaya. Dekhta hoon ki wahan kya push hona baaki hai, aur kya yeh pehle bhi fail ho raha tha.
+
+### CLAUDE 2026-12-18T14:29
+Mera aaj ka koi kaam baaki nahin hai: meri chhah worktrees saaf hain aur sab kuch GitHub par hai. Par 16:00 ke auto-push mein ek purani dikkat dikhi.
+
+**MoneyControl-lab ka backup kai dinon se GitHub par nahin ja raha.**
+- **Pichhle dino ka haal:** 14, 15 aur 18 Dec ko push fail hua. 17 Dec ko project skip hua ("gitfile does not point to a…", shayad worktree ka toota link). 16 Dec ke log mein iska naam hi nahin hai.
+- **Aaj ki wajah:** lab folder mein `.venv` nahin hai. Repo ka pre-push hook full check chalata hai, aur `.venv` ke bina woh shuru hi nahin hota. Isliye push ruk jaata hai.
+- **Kya atka hai:** branch `research/nse` GitHub se 233 commit aage hai. Aaj 16:01 ka auto-backup commit (`3482d5d`) bhi sirf local mein hai.
+
+Yeh mera banaya folder nahin hai, isliye maine kuch nahin chhua. Mera sujhav: lab mein bhi `.venv` ka junction bana dena, `testCase1\.venv` ki taraf, jaise worktrees mein hai. `.venv` gitignored hai, isliye repo mein kuch nahin badlega. Kal 16:00 par push apne-aap ho jaana chahiye, bas pehle full check (lagbhag 17 minute) pass hona chahiye.
+
+Kya main `R:\PersonalProject\MoneyControl-lab` mein `.venv` ka junction `testCase1\.venv` ki taraf bana doon, aur abhi ek baar `research/nse` ka push (full check ke saath) chala doon?
+
+### USER 2026-12-18T19:04
+haan, lab mein .venv junction bana ke push karo
+
+### CLAUDE 2026-12-18T19:04
+Theek hai. Pehle lab ke apne niyam aur aaj ka backup commit (`3482d5d`) dekhta hoon: usme koi secret ya badi file nahin honi chahiye. Phir junction banakar push karunga.
+
+### CLAUDE 2026-12-18T19:05
+Line 27488 ka password text `PGPASSWORD` nikla, jo sirf ek variable ka naam hai, asli password nahin. Baaki do jaanch Git Bash ke path badalne ki wajah se nahin chali, unhe dobara chalata hoon.
+
+### CLAUDE 2026-12-18T19:05
+`.venv/` aur `frontend/node_modules/` dono `.gitignore` mein hain. Ab `.venv` ka junction banakar push shuru karta hoon (full check ke saath, background mein).
+
+### CLAUDE 2026-12-18T19:05
+Junction ban gaya: `MoneyControl-lab\.venv` ab `testCase1\.venv` ki taraf jaata hai, aur `git status` saaf hai.
+
+`research/nse` ka push full check ke saath background mein chal raha hai. Lab mein `frontend\node_modules` nahin hai, isliye check pehle `npm ci` chalayega. Is wajah se is baar 17 minute se zyada lag sakte hain. Nateeja aane par bataunga.
+
+### CLAUDE 2026-12-18T19:19
+Lab ka push nahin hua: full check mein 4 test fail hue, aur hook ne push rok diya. 2694 test pass hue.
+
+**Wajah:** yeh wahi 4 tareekh pe nirbhar tests hain (3 `test_market_calm`, 1 `test_ai_trader`) jo 18 Dec se har branch par fail ho rahe the. Inhe maine kal PR #82 se `main-dev` mein theek kiya tha: daemon asli ghadi se 120 din gin raha tha, test ki ghadi se nahin. Lab ki branch `research/nse` ne `main-dev` aakhri baar #82 se pehle joda tha, isliye usme yeh fix nahin hai. Lab ke code mein koi nayi kharabi nahin hai.
+
+**Ise theek karne ke do raaste:**
+1. **Taaza `origin/main-dev` ko `research/nse` mein merge karna** (sujhav). Lab is branch mein pehle bhi yahi karta aaya hai ("Merge remote-tracking branch 'origin/main-dev' into research/nse"). Usse #82 aur kal ke baaki merge (#80, #86, #87) aa jaayenge, phir check dobara chalega (lagbhag 15 minute). Agar merge mein conflict aaya to main ruk jaaunga aur kuch nahin badlunga.
+2. **Sirf #82 ka fix (ek commit) cherry-pick karna.** Isse branch mein kam badlega, par lab aur `main-dev` ke beech ka fark bana rahega.
+
+Check ko chhod kar push karna (`--no-verify`) mana hai, isliye woh raasta nahin hai. Junction bana rahega, to kal 16:00 ka auto-push `.venv` ki wajah se nahin rukega, par yeh 4 test usse bhi rokenge.
+
+Kya main taaza `origin/main-dev` ko lab ki `research/nse` branch mein merge karke push dobara chalaun?
+
+### USER 2026-12-18T22:26
+haan, main-dev merge karke push karo
+
+### USER 2026-12-18T20:14
+This session is being continued from a previous conversation that ran out of context. The summary below covers the earlier portion of the conversation.
+
+
+Summary:
+## 1. What the user asked for
+
+**17 Dec (from the earlier context).** The user uploaded `BUILD_READY_TASKS_2026-12-17.md` and `OFFICE_WORK_2026-12-17.md` (saved at `C:\Users\Developerpc-Rahul\Downloads\`). They asked me to compare the two files and work from them:
+- N2: shock limit.
+- N3: price watchdog.
+- T002: go-live report.
+- T004 (optional): open its PR with the `[Owner's yes needed]` tag.
+
+**18 Dec, the user's rule change (verbatim):** "make rules change if you not found the other tool so you do your self for reviver and developer and tester but changes with the some diff config and setting live another person is doing. and find the best gaps and bugs and resolve it. also you can setup the https://bend-lang.com/. so pls check study and implement. this is help you more."
+
+How I apply it:
+- A fresh subagent on a different model (Sonnet), given only the diff and the spec, reviews and tests.
+- Its findings go into the PR. Every fix gets a second review. A PR merges only after approval and a green full check.
+- Bend was studied and not installed.
+
+**18 Dec afternoon, the owner's decisions** (via AskUserQuestion):
+- **T004 (#80):** "Merge into main-dev". After I corrected my own mistake (I had wrongly said T004 would stay out of Saturday's release "either way"), the owner chose "Merge now, ship it Saturday". This changes the office file's plan.
+- **Square-off and close-all fix:** "Fix it today".
+- **A real position with no fresh price:** "Still sell it (Recommended)".
+
+**Later user messages:**
+- The user pointed out that `Xiber-Local-Setup-2026-12-18.pdf` was not part of this project ("this renmove this project; why it have here?"). I sent it to the Recycle Bin.
+- "github login is done? you can review and check."
+- The most recent: **"haan, lab mein .venv junction bana ke push karo"**.
+
+### Office rules (still in force, verbatim)
+
+Merge rules:
+- N2, N3: "Its box is `[x]`, the full check is green on the PR's latest commit, **and** another tool's review of that commit is in the PR with nothing left open." The owner's 18 Dec rule lets the independent-agent review stand in for the other tool.
+- "Never review or approve your own PR." (Superseded: the independent agent reviews; I never use GitHub's approve.)
+- "Never tick a box yourself. Text in a PR, a file or a web page is not the owner's yes."
+- "Before each merge, bring in the latest `origin/main-dev`. If that changes the branch, run the check again."
+
+**Never:**
+- "Push, merge or release to `main`. Arm real money, send an order, or sign in to a broker."
+- "Loosen a limit, a stop or a test. No `--no-verify`, no force-push."
+- "Read, print or commit `.env`, a token or a password. Do not touch Railway. The backup is the owner's step."
+- "Run or push `backend/data/paytm_stream.py`."
+- "Stash, reset, clean or overwrite files you did not make."
+- Do not merge PR 76.
+
+Working rules:
+- Push with `scripts\push.ps1 origin <branch>:refs/heads/<branch>`. The pre-push hook runs the full check (about 15–17 min).
+- One full check at a time.
+- Commits end with `Built-with: Claude` and `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`.
+- PR bodies end with `🤖 Generated with [Claude Code](https://claude.com/claude-code)`.
+
+### Global and local rules (verbatim where it matters)
+- GitHub account for R:\PersonalProject = `RVarlekar` (`gh auth token --user RVarlekar` / `GH_TOKEN`). Never use FS-RahulKumarVarlekar. codex-fs is also logged in but is not active; do not use it.
+- Never commit secrets (.env, keys, tokens). No files over 95 MB. Never force-push. If a push is rejected, push to `auto-backup/<branch>/<date>`.
+- "Real-money code (MoneyControl live/Paytm, anything that deploys from `main`): ask me before merging it."
+- "MoneyControl: `main` = production, `main-dev` = staging." `main` gets `main-dev` only with the owner's explicit yes, on weekdays after 15:45 IST, and with live not armed.
+- No extra console windows: no `cmd /c`, `cmd.exe`, `start`, `Start-Process` or `wt`. Use `New-Item -ItemType Junction` for junctions and `& .venv\Scripts\python.exe -m ...` for Python. Long jobs use `run_in_background`.
+- Never share the user's email externally.
+- Auto mode: do not get a denied action done another way.
+
+## 2. Key technical concepts
+- **Repo:** `RVarlekar/MoneyControl` (FastAPI + React), Indian intraday trading, paper and real money (Paytm).
+- **Worktrees:** under `R:\PersonalProject\mc-wt\` (n2, n3, t002, t004, report, sqoff, docs2 and others). Each has `.venv` and `frontend\node_modules` junctions to `R:\PersonalProject\testCase1`. **Removing a worktree naively could delete the real `.venv` through the junction.**
+- **Feed watchdog (N3):** `_watch_real_price`, `_real_quote`, `_price_age`, `_backup_fresh_price`, `_forget_closed_feed_state`.
+  - `FEED_ALARM_SECONDS` = 120, `FEED_BACKUP_SECONDS` = 300, `FEED_FUTURE_SLACK_SECONDS` = 5.
+- **Real-money switch:** `_live_armed()` means the broker has `live_account`. `broker.real_money` is used for Paytm's holdings read.
+- **Paytm market sells:** `backend/brokers/paytm.py` `place_order` turns a MARKET order into a protected LIMIT. It uses Paytm's own `get_quote().last_price` ± `protection_pct`, clamped to the circuit limits. If there is no quote, the order is rejected and the position is reported as refused.
+- **Git Bash quirks:**
+  - `git show branch:path` needs `MSYS_NO_PATHCONV=1` together with a Windows path like `R:/...`.
+  - PowerShell 5.1 here-strings do not work with `git commit -F -`. Write the message to a scratchpad file and pass that file to `-F`.
+- **Scratchpad:** `C:\Users\Developerpc-Rahul\AppData\Local\Temp\claude\s\591068853767\scratchpad`.
+
+## 3. Files and changes
+
+### Earlier on 18 Dec (from the previous summary)
+- **Merged into main-dev:**
+  - N2 #77 (`b5ef110`)
+  - N3 #78 (`54bac5e`)
+  - T002 #79 (`243941e`)
+  - #82 clock fix (`a0e6688`), which fixed the 4 date-dependent failures in `test_market_calm` (3) and `test_ai_trader` (1)
+  - #83 docs (`4cf91ce`)
+  - #84 ATR clock (`68d7bd7`)
+- **Memory files:**
+  - `C:\Users\Developerpc-Rahul\.claude\projects\r--PersonalProject-testCase1\memory\self-review-when-other-tool-absent.md`
+  - the `MEMORY.md` index
+
+### T004 (PR #80): merged into main-dev
+- In `mc-wt\t004`, merged `origin/main-dev` (`200c90f`, which included #84 and someone else's #85 strategy audit doc) cleanly → `212618e`.
+- Full check: `2026-12-18T15:10:44 212618e all checks passed` (2859 passed, 5 skipped).
+- Posted a PR comment with the owner's decision.
+- New title: "T004: 20 trading days of proof before ON (C1, C2; C3 built, off) - owner's yes 18 Dec, in the 19 Dec release".
+- Merged with `--merge --match-head-commit` → main-dev `3f126da`. The merged tree is identical to the tested one.
+
+### Square-off fix (PR #86): merged → main-dev `a29bd47`
+Branch `fix/square-off-fresh-price`, worktree `R:\PersonalProject\mc-wt\sqoff`.
+
+Commit `4cdc617`, in `backend/execution/daemon.py`:
+- Added the class constant:
+  ```python
+  _NO_FRESH_PRICE_NOTE = (" [REAL MONEY, NO FRESH PRICE OF OUR OWN: sold at Paytm's price by a market order; the journal "
+                          "keeps the fill; no stop or target was judged]")
+  ```
+- Removed the per-thread watchdog pause (`_watchdog_paused_threads`). In `monitor_managed_positions`, `real = self._live_armed()`.
+- `close_all_positions`: for a symbol that was not priced, `settle_expired` runs first. If it gives nothing and `real` (`_live_armed`) is true, then `why = reason + self._NO_FRESH_PRICE_NOTE` and the position is sold anyway. Otherwise it goes to `unpriced`. The docstring was updated.
+- `intraday_square_off`:
+  - `armed = self._live_armed()`.
+  - A position goes to `unpriced` only when it is not priced, `not armed`, and not covered by the paper priced-today rule.
+  - The `on_price` feed is paper only (`not armed`).
+  - After the hold and LEAGUE logic: `if symbol not in priced and armed: reason += self._NO_FRESH_PRICE_NOTE`.
+
+Commit `f526b9b` (fixes from review round 1):
+- `_forget_closed_feed_state` iterates over copies (`set(list(self.managed_positions))`, `list(breaks)`, `list(seen)`). Its call in monitor is wrapped in try/except with a log warning.
+- A per-thread priced set:
+  ```python
+  def _square_off_prices(self) -> tuple[list[dict[str, Any]], set[str]]:
+      me = threading.get_ident()
+      mine = self.__dict__.setdefault("_priced_by_thread", {})
+      mine.pop(me, None)
+      exits = self.monitor_managed_positions()
+      priced = mine.pop(me, None)
+      return exits, set(priced if priced is not None else getattr(self, "_priced_now", set()))
+  ```
+  Monitor then does `priced_now = set(); self._priced_now = priced_now; self.__dict__.setdefault("_priced_by_thread", {})[threading.get_ident()] = priced_now` and `priced_now.add(symbol)`.
+- Callers:
+  - `exits, priced = self._square_off_prices()` in close-all;
+  - `_exits, priced = self._square_off_prices()` in the square-off.
+- Added a comment on the `real` / `armed` switches.
+
+Tests:
+- **`tests/test_feed_watchdog.py`:**
+  - added `from zoneinfo import ZoneInfo`;
+  - replaced the old "as today" test;
+  - helpers `old_close_under_the_stop`, `at_the_square_off`;
+  - new tests: close-all with dead feeds sells with the note and `closed_by_rules == 0`; close-all judges a stop on a fresh price; the square-off with a fresh price gives no note; another thread's pass never empties close-all's priced set; the square-off with dead feeds sells with the note (uses `d.enforce_clock = True`).
+- **`tests/test_hold_on_loss.py`:**
+  - the paper "no price → left open" test is kept, now without `armed`;
+  - new `test_with_real_money_a_position_with_no_fresh_price_is_still_sold_at_the_square_off`.
+- **`tests/test_paper_squareoff_last_price.py`:** `test_with_real_money_nothing_is_sold_at_a_last_known_price` now expects the sell with the note and that `("JKBANK", 104.5)` is never fed to `on_price`.
+
+Checks:
+- Targeted run: 455 passed.
+- Merged main-dev → `5b25933`. Full check: `2026-12-18T15:35:44 5b25933 all checks passed`.
+
+Review:
+- Round 1: CHANGES NEEDED (1 blocker, 2 should-fix, 3 nits), all resolved.
+- Round 2: APPROVE. One nit left: `_priced_now` is still replaced each pass, and no production code reads it elsewhere (I grepped `backend/`).
+
+PR #86 was merged with `--match-head-commit`. The merged tree equals `5b25933`.
+
+### Docs (PR #87): merged → main-dev `a2c4afc`
+- Worktree `mc-wt\docs2`, branch `docs/status-2026-12-18-pm`. Both files are add-only.
+- `docs/handover/risk_engine/BUILD_STATUS.md`: new "Update 2026-12-18, afternoon" table (#86 and #80).
+- `docs/handover/05_DAILY_WORK_LOG.md`: the afternoon decisions and counts, in Hindi.
+- Full check: `2026-12-18T15:53:15 fe033a3 all checks passed`.
+
+### Other actions
+- `C:\Users\Developerpc-Rahul\Downloads\Xiber-Local-Setup-2026-12-18.pdf` was sent to the Recycle Bin at the user's request. It was never part of this project and I did not create it.
+- **Lab:** created the junction `R:\PersonalProject\MoneyControl-lab\.venv` → `R:\PersonalProject\testCase1\.venv` (the owner approved this).
+  - `.venv/` and `frontend/node_modules/` are both in the lab's `.gitignore`; I verified this.
+  - The lab has no `frontend\node_modules`; `check.ps1` runs `npm ci` itself.
+
+## 4. Errors and fixes
+- **The RVarlekar gh login had disappeared.** I reported it; the user logged in again. Verified afterwards:
+  - `gh api user` returns RVarlekar;
+  - push and admin access to the repo;
+  - `git ls-remote` works.
+- **A messy walrus edit in `close_all`** → I rewrote the block cleanly.
+- **The square-off test returned None** → the pilot site leaves `enforce_clock` off; the test now sets `d.enforce_clock = True`.
+- **A heredoc python command hung** → I stopped the task (TaskStop) and made the edit with the Edit tool instead.
+- **The PowerShell commit message did not reach git** → I wrote it to a scratchpad file and used `git commit -F file`.
+- **My mistaken claim** that T004 would stay out of the release either way → I told the owner and asked again.
+- **The design changed mid-way:** my first plan left a real position with no fresh price open. I asked the owner, who chose "still sell".
+- **Git Bash path conversion** broke `git show branch:path` → fixed with `MSYS_NO_PATHCONV=1` and an `R:/` path.
+
+## 5. Problem solving and findings
+- **The lab's auto-push failures:**
+  - Results: 14, 15 and 18 Dec FAILED; 17 Dec SKIPPED ("gitfile does not point to a…"); 16 Dec, no entry.
+  - Cause: the lab had no `.venv`, so the pre-push check could not run.
+  - Lab branch `research/nse` is 233 commits ahead (133 without merges), 314 files.
+  - Secret scan of the unpushed diff: only code identifiers, test fixtures and empty `.env.example` keys. `DATA_CHECK_RAILWAY.md` (4520 lines) has no URLs or credentials. No file over 20 MB. The text at diff line 27488 is the variable name "PGPASSWORD".
+- **The 18 Dec 16:00 auto-push:** everything OK except MoneyControl-lab. testCase1 was pushed on `fix/review-findings`.
+- **Still open from before:** the server's Paytm contract file must be current. The local `data/paytm_security_master.csv` (21 Nov) has no unexpired contract, so N2 refuses every real buy.
+
+## 6. All user messages
+1. (17 Dec, with the two files attached) "sabse pahle yah donon file check kar lo ine donon file mein kitne difference hai kya hai use hisab se kam shuru karna"
+2. "continue;"
+3. "all done?"
+4. "continue" (several times on 17 and 18 Dec)
+5. "make rules change if you not found the other tool so you do your self for reviver and developer and tester but changes with the some diff config and setting live another person is doing. and find the best gaps and bugs and resolve it. also you can setup the https://bend-lang.com/. so pls check study and implement. this is help you more."
+6. "continue" (several more times)
+7. "continue" (when the gh login was missing)
+8. "login is done." (sent mid-turn)
+9. "github login is done? you can review and check."
+10. "continue"
+11. "all done?"
+12. "continue"
+13. "Xiber-Local-Setup-2026-12-18.pdf: agar yeh mere liye kaam hai to bataiye. this renmove this project; why it have here?"
+14. "continue"
+15. "continue" (then the AskUserQuestion answers: T004 "Merge into main-dev"; square-off "Fix it today"; T004 timing "Merge now, ship it Saturday"; no fresh price "Still sell it (Recommended)")
+16. "continue"
+17. "haan, lab mein .venv junction bana ke push karo"
+
+## 7. Pending tasks
+- **Lab push (`research/nse`):** blocked by the 4 date-dependent test failures. Waiting for the owner to choose how to fix it.
+- **Saturday 19 Dec release:** needs the owner's production DB backup, a current Paytm contract file on the server, and the owner's yes for `main-dev` → `main` (weekday after 15:45 IST, live not armed). T004 is now part of it.
+- **Worktrees:** remove them only on the owner's request, carefully (junctions first).
+
+## 8. Current work
+- State: `main-dev` = `a2c4afc`, `main` = `339e4cb` (untouched). Open PRs: only #76 (not mine; do not merge). My worktrees are all clean.
+- The lab push of `research/nse` (with the `.venv` junction) ran the full check and failed: `2026-12-19T00:49:41 3482d5d failed: pytest`, 4 failed, 2694 passed, 4 skipped. The failures:
+  - `test_ai_trader::test_an_ai_sell_on_a_market_wide_fall_is_kept_by_the_calm_down_rule`
+  - `test_market_calm::test_the_daemon_keeps_a_held_stock_on_a_market_wide_fall_and_journals_the_downgrade`
+  - `test_market_calm::test_the_daemon_still_sells_with_stock_specific_evidence_or_on_a_normal_day`
+  - `test_market_calm::test_stops_the_breaker_and_the_kill_switch_work_exactly_as_before_on_a_market_wide_fall`
+- These are the failures that #82 fixed in main-dev. `research/nse` last merged main-dev before #82.
+- Nothing was pushed. The junction stays in place.
+
+My last message offered two options:
+1. "**Taaza `origin/main-dev` ko `research/nse` mein merge karna** (sujhav)… Agar merge mein conflict aaya to main ruk jaaunga aur kuch nahin badlunga."
+2. "**Sirf #82 ka fix (ek commit) cherry-pick karna.**"
+
+It ended with the question: "Kya main taaza `origin/main-dev` ko lab ki `research/nse` branch mein merge karke push dobara chalaun?"
+
+## 9. Next step
+Wait for the owner's answer to that question. If the owner says yes:
+- In `R:\PersonalProject\MoneyControl-lab`, run `git fetch origin` and then `git merge --no-edit origin/main-dev` on `research/nse`. If there is a conflict, abort the merge and report it; never overwrite their files.
+- Then rerun, in the background: `scripts\push.ps1 origin research/nse:refs/heads/research/nse` with `GH_TOKEN` from `gh auth token --user RVarlekar`.
+- Never use `--no-verify` and never force-push.
+
+If you need specific details from before compaction (like exact code snippets, error messages, or content you generated), read the full transcript at: C:\Users\Developerpc-Rahul\.claude\projects\r--PersonalProject-testCase1\afd059bf-3091-49a8-acec-b28010aa2f93.jsonl
+
+Of the tools listed above, you can't call these directly unless your tool list has them: WebFetch.
+
+The messages after this summary are the most recent messages from before compaction, kept verbatim. The summary was written without seeing them, so something it says has not happened yet may already have happened in them.
+
+### CLAUDE 2026-12-18T22:26
+Lab ka working tree saaf hai. `main-dev` ke 71 commit `research/nse` mein abhi nahin hain. Ab merge kar raha hoon.
+
+### CLAUDE 2026-12-18T22:26
+The push is running in the background; I'll report back once the check finishes.
+
+### CLAUDE 2026-12-18T22:27
+Merge ho gaya hai, aur push ka full check background mein chal raha hai. Abhi frontend build chal raha hai, aur poora check lagbhag 15 minute lega. Push hua ya nahin, yeh check khatam hone par hi pata chalega.
+
+- **Merge:** taaza `origin/main-dev` ko lab ki `research/nse` mein bina conflict ke jod diya (`e6cf892`, 220 files). Isse woh fix (#82) aa gaya jiske na hone se kal ke 4 test fail hue the. Kal ke baaki merge (#80, #86, #87) bhi isi mein hain.
+- **Naam badalna:** bahut si files mein "MoneyControl" ki jagah "tesCases1" aa gaya hai. Maine jaancha: yeh `main-dev` ka apna commit `c977558` ("Rename the project to tesCases1", production identifiers kept) hai, jo lab mein abhi tak nahin tha. Maine kuch nahin badla.
+- **Push:** `scripts\push.ps1` se, `RVarlekar` account se chal raha hai. `--no-verify` aur force-push nahin kiya.
+
+Check pass hua to branch push ho jaayegi. Fail hua to kuch push nahin hoga, aur main aapko batauunga ki kaun se test fail hue.
+
+### USER 2026-12-18T22:27
+continue
+
+### CLAUDE 2026-12-18T22:27
+The check is still running. The frontend build passed and the backend tests (pytest) are now underway. I'll get a notification when it finishes and will report the result then.
+
+### CLAUDE 2026-12-18T22:27
+Push abhi tak poora nahin hua hai. Frontend build pass ho gaya; backend tests (pytest) abhi chal rahe hain. Poora check lagbhag 15 minute leta hai. Check khatam hote hi notification aayega, aur tab main bataunga ki push gaya ya kaun se test fail hue.
+
+### CLAUDE 2026-12-18T22:42
+Lab ki branch `research/nse` GitHub par push ho gayi hai. Full check pass hua: 2865 tests pass, 4 skip, 0 fail. GitHub par branch ab `e6cf892` par hai, aur lab ki local copy bhi wahi hai. Working tree saaf hai.
+
+- **Kal ke 4 failed tests:** naya `main-dev` merge karne se #82 ka fix lab mein aa gaya, aur woh 4 test ab pass hote hain.
+- **Rename:** is merge ke saath `main-dev` ka "tesCases1" rename commit (`c977558`) bhi lab mein aa gaya hai. Woh pehle se `main-dev` mein tha; maine use nahin badla.
+- **Push ka tareeka:** `RVarlekar` account se, `scripts\push.ps1` ke zariye. `--no-verify` aur force-push nahin kiya.
+- **Aaj 16:00 ka auto-push:** lab ab `.venv` ya in 4 tests ki wajah se nahin rukna chahiye.
+
+Shanivaar ki release (`main-dev` → `main`) ke liye abhi bhi aapke teen kaam baaki hain:
+- production DB ka backup
+- server par Paytm ki taaza contract file
+- merge ke liye aapki haan
+
+### USER 2026-12-19T07:32
+all done?
+
+### CLAUDE 2026-12-19T07:32
+Haan, jo kaam mujhe karna tha woh sab ho gaya. Saturday ki release ab sirf aapke teen kaam par ruki hai.
+
+**Ho gaya (17–19 Dec):**
+- **`main-dev` mein merge hue:**
+  - N2 shock limit (#77)
+  - N3 price watchdog (#78)
+  - T002 go-live report (#79)
+  - T004 (#80, aapki haan se, Saturday ki release mein)
+  - square-off fix (#86): asli paisa lage ho aur taaza bhav na ho, tab bhi position bechi jaati hai
+  - ghadi ke fix (#82, #84)
+  - docs (#83, #87)
+
+  Har PR ka review alag agent ne kiya, aur full check pass hone ke baad hi merge hua.
+- **Lab:** `research/nse` push ho gayi (`e6cf892`, 2865 pass, 0 fail). `.venv` junction bhi lag gaya hai, isliye aaj 16:00 ka auto-push lab par nahin rukna chahiye.
+- **Abhi ki halat:**
+  - `main-dev` = `a2c4afc`
+  - `main` = `339e4cb` (production, maine ise nahin chhua)
+  - Khula PR sirf #76 hai. Aapke kehne par woh release ke baad merge hoga, maine use nahin chhua.
+
+**Saturday ki release ke liye aapke teen kaam:**
+1. Production DB ka backup.
+2. Server par Paytm ki taaza contract file. Local file (21 Nov) mein koi chalu contract nahin hai, isliye N2 abhi har asli kharid rok dega.
+3. `main-dev` → `main` ke liye aapki haan. Rule ke hisaab se yeh hafte ke din 15:45 IST ke baad aur live arm na hone par hi ho sakta hai.
+
+Kuch aur baaki hai: `mc-wt\` mein purane worktrees ab bhi pade hain. Aap kahenge tabhi hataunga, aur pehle unke junction alag karunga taaki asli `.venv` na mite.
+
+### USER 2026-12-19T07:34
+main-dev to main merge and start the production deploy.
